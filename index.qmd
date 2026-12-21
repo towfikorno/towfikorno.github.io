@@ -4,6 +4,11 @@ page-layout: custom
 toc: false
 resources:
   - assets/images/hero-delta.png
+  - assets/images/profile.jpg
+  - assets/images/bangladesh.webp
+  - assets/images/germany.webp
+  - assets/images/flood-exposure.webp
+  - assets/images/gwi-globe-final.webp
 ---
 
 ```{=html}
@@ -204,6 +209,631 @@ resources:
       <div class="achievement-label">
         Budget Oversight
       </div>
+    </div>
+
+  </div>
+
+</section>
+<!-- SECTION 04: ABOUT ME -->
+
+<section class="about-section">
+
+  <div class="about-grid">
+
+    <!-- Professional Profile -->
+
+    <div class="about-profile">
+
+      <img
+        src="assets/images/profile.jpg"
+        alt="Md. Towfikul Islam"
+        class="profile-image"
+        loading="lazy"
+      >
+
+      <h3>Md. Towfikul Islam</h3>
+
+      <p class="profile-position">
+        MSc Climate Change Management
+      </p>
+
+      <p class="profile-affiliation">
+        Hochschule Weihenstephan-Triesdorf
+      </p>
+
+      <p class="profile-location">
+        Bavaria, Germany
+      </p>
+
+      <div class="profile-links">
+
+        <a href="https://github.com/towfikorno"
+           target="_blank"
+           rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- Professional Biography -->
+
+    <div class="about-content">
+
+      <h2>About Me</h2>
+
+      <div class="section-accent"></div>
+
+      <p class="about-highlight">
+        Connecting environmental sustainability,
+        international development and geospatial research.
+      </p>
+
+      <p>
+        My academic journey began at Jahangirnagar University,
+        Bangladesh, where I completed my bachelor's and master's
+        degrees in Geography and Environment.
+      </p>
+
+      <p>
+        Over the past decade, I have worked across international
+        development cooperation, environmental sustainability,
+        resource efficiency, occupational health and safety,
+        and institutional capacity development.
+      </p>
+
+      <p>
+        My professional experience has involved collaboration
+        with government institutions, industry stakeholders and
+        international development partners to advance safer
+        workplaces and sustainable industrial practices.
+      </p>
+
+      <p>
+        Through my current master's studies in Germany, I am
+        developing my capabilities in climate risk assessment,
+        geospatial analytics and infrastructure resilience.
+        I am particularly interested in how emerging technologies
+        and applied research can support environmental
+        decision-making.
+      </p>
+
+      <a href="about.html" class="about-button">
+        Read Full Profile →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- SECTION 04A: GWI CURRENT AFFILIATION -->
+
+<section class="gwi-section" id="gwi-affiliation">
+
+  <div class="gwi-container">
+
+    <!-- Professional affiliation -->
+
+    <div class="gwi-content">
+
+      <div class="gwi-eyebrow">
+
+        <span class="gwi-accent"></span>
+
+        <span>Current Affiliation</span>
+
+      </div>
+
+      <h2 class="gwi-title">
+        Geospatial Works International
+      </h2>
+
+      <h3 class="gwi-position">
+        Managing Partner – Strategy &amp;
+        International Development
+      </h3>
+
+      <!-- Draft description: refine before publication -->
+
+      <p class="gwi-description">
+        My focus is on building international partnerships
+        and expanding geospatial and environmental consulting
+        services.
+      </p>
+
+      <!-- Official Geospatial Works website -->
+      <a href="https://geospatialworks.com.bd/"
+         class="gwi-button"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Visit Geospatial Works (opens in a new tab)">
+        Visit Geospatial Works ↗
+      </a>
+
+    </div>
+
+    <!-- R-generated geographical visualisation -->
+
+    <div class="gwi-visual">
+
+      <div class="gwi-globe-wrapper">
+
+        <img
+          src="assets/images/gwi-globe-final.webp"
+          alt="Orthographic globe showing a geographical
+          connection between Munich, Germany and
+          Dhaka, Bangladesh"
+          class="gwi-globe"
+          width="1600"
+          height="1600"
+          loading="lazy"
+        >
+
+        <!-- Animated Munich marker -->
+
+        <span
+          class="gwi-pulse gwi-munich"
+          aria-hidden="true">
+        </span>
+
+        <!-- Animated Dhaka marker -->
+
+        <span
+          class="gwi-pulse gwi-dhaka"
+          aria-hidden="true">
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- SECTION 05: FROM BANGLADESH TO GERMANY -->
+
+<section class="journey-section">
+
+  <div class="journey-container">
+
+    <div class="journey-header">
+
+      <div>
+        <h2>From Bangladesh to Germany</h2>
+        <div class="section-accent"></div>
+      </div>
+
+      <a href="about.html#timeline" class="journey-button">
+        View My Timeline →
+      </a>
+
+    </div>
+
+    <div class="journey-grid">
+
+      <!-- Bangladesh -->
+
+      <article class="journey-card">
+
+        <div class="journey-image">
+
+          <img
+            src="assets/images/bangladesh.webp"
+            alt="Illustration of a textile facility with wastewater treatment infrastructure and rooftop solar panels in Bangladesh"
+            loading="lazy"
+          >
+
+          <div class="journey-overlay">
+            <h3>Bangladesh</h3>
+          </div>
+
+        </div>
+
+        <div class="journey-content">
+
+          <h4>Environmental Sustainability &amp; Industrial Safety</h4>
+
+          <p>
+            Over a decade of professional experience in international
+            development cooperation, environmental sustainability,
+            resource efficiency, occupational health and safety,
+            private sector development and institutional capacity
+            building.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- Germany -->
+
+      <article class="journey-card">
+
+        <div class="journey-image">
+
+          <img
+            src="assets/images/germany.webp"
+            alt="Illustration of a river, road bridge and surrounding landscape in southern Germany"
+            loading="lazy"
+          >
+
+          <div class="journey-overlay">
+            <h3>Germany</h3>
+          </div>
+
+        </div>
+
+        <div class="journey-content">
+
+          <h4>Climate Change &amp; Geospatial Research</h4>
+
+          <p>
+            Through my MSc in Climate Change Management at HSWT,
+            I am developing my expertise in climate risk assessment,
+            geospatial analytics, critical infrastructure resilience
+            and data-driven approaches to climate adaptation.
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+    <p class="journey-credit">
+      AI-generated illustrations representing my professional
+      and academic journey.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- SECTION 06: FEATURED PROJECT -->
+
+<section class="featured-section">
+
+  <div class="featured-container">
+
+    <!-- Section heading -->
+
+    <div class="featured-header">
+
+      <div>
+        <h2>Featured Project</h2>
+        <div class="section-accent"></div>
+      </div>
+
+      <a href="projects.html" class="projects-link">
+        All Projects →
+      </a>
+
+    </div>
+
+    <!-- Featured project card -->
+
+    <article class="featured-card">
+
+      <!-- Project image -->
+
+      <div class="featured-image">
+
+        <img
+          src="assets/images/flood-exposure.webp"
+          alt="Conceptual illustration of floodwater
+          inundating a road near a river and settlement"
+          loading="lazy"
+        >
+
+        <div class="featured-image-credit">
+          AI-generated conceptual illustration
+        </div>
+
+      </div>
+
+      <!-- Project information -->
+
+      <div class="featured-content">
+
+        <div class="project-status">
+          <span class="status-dot"></span>
+          Research in Progress
+        </div>
+
+        <h3>
+          Flood Exposure of Road Infrastructure
+          in Bavaria, Germany
+        </h3>
+
+        <p class="featured-description">
+          This independent project investigates the spatial
+          exposure of road infrastructure to flooding,
+          with an initial focus on Freising, Bavaria.
+          It explores how geospatial analysis can support
+          climate adaptation and infrastructure resilience
+          planning.
+        </p>
+
+        <!-- Project details -->
+
+        <div class="project-details">
+
+          <div class="project-detail">
+            <span class="detail-label">Study Area</span>
+            <span class="detail-value">
+              Freising, Bavaria, Germany
+            </span>
+          </div>
+
+          <div class="project-detail">
+            <span class="detail-label">Current Stage</span>
+            <span class="detail-value">
+              Literature Review &amp; Methodological Development
+            </span>
+          </div>
+
+        </div>
+
+        <!-- Technical tools -->
+
+        <div class="project-tools">
+
+          <span>QGIS</span>
+          <span>R</span>
+          <span>GitHub</span>
+
+        </div>
+
+        <!-- Project button -->
+
+        <div class="featured-buttons">
+
+          <a href="projects.html#flood-exposure"
+             class="featured-button">
+            Explore Project →
+          </a>
+
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<!-- SECTION 07: EXPERTISE AND RESEARCH INTERESTS -->
+
+<section class="research-section">
+
+  <div class="research-container">
+
+    <!-- Section heading -->
+
+    <div class="research-header">
+
+      <div>
+        <h2>Areas of Expertise &amp; Research Interests</h2>
+        <div class="section-accent"></div>
+      </div>
+
+      <a href="research.html" class="research-button">
+        Explore Research →
+      </a>
+
+    </div>
+
+    <div class="research-grid">
+
+      <!-- 07.1 SUSTAINABLE DEVELOPMENT -->
+
+      <article class="research-card">
+
+        <div class="research-card-top">
+
+          <svg class="research-icon"
+               viewBox="0 0 24 24"
+               aria-hidden="true">
+            <path d="M3 12A9 9 0 0 1 19 6"/>
+            <path d="M19 2V6H15"/>
+            <path d="M21 12A9 9 0 0 1 5 18"/>
+            <path d="M5 22V18H9"/>
+            <path d="M12 17V12"/>
+            <path d="M12 13C8 13 7 11 7 8
+                     C11 8 12 10 12 13Z"/>
+            <path d="M12 12C16 12 17 10 17 8
+                     C13 8 12 10 12 12Z"/>
+          </svg>
+
+          <span class="research-category">
+            Professional Experience
+          </span>
+
+        </div>
+
+        <h3>Sustainable Development &amp; Resource Efficiency</h3>
+
+        <p>
+          International development cooperation, sustainable
+          industrial development, cleaner production,
+          resource efficiency and institutional capacity building.
+        </p>
+
+      </article>
+
+
+      <!-- 07.2 ENVIRONMENT, HEALTH AND SAFETY -->
+
+      <article class="research-card">
+
+        <div class="research-card-top">
+
+          <svg class="research-icon"
+               viewBox="0 0 24 24"
+               aria-hidden="true">
+            <path d="M12 22S20 18 20 11V5
+                     L12 2L4 5V11
+                     C4 18 12 22 12 22Z"/>
+            <path d="M8 12L11 15L16 9"/>
+          </svg>
+
+          <span class="research-category">
+            Professional Experience
+          </span>
+
+        </div>
+
+        <h3>Environment, Health &amp; Safety</h3>
+
+        <p>
+          Environmental compliance, occupational health and
+          safety, chemical safety, industrial risk management
+          and workplace safety governance.
+        </p>
+
+      </article>
+
+
+      <!-- 07.3 CLIMATE CHANGE -->
+
+      <article class="research-card">
+
+        <div class="research-card-top">
+
+          <svg class="research-icon"
+               viewBox="0 0 24 24"
+               aria-hidden="true">
+            <circle cx="10" cy="10" r="7"/>
+            <ellipse cx="10" cy="10" rx="3" ry="7"/>
+            <path d="M3 10H17"/>
+            <circle cx="19" cy="4" r="2"/>
+            <path d="M2 19Q4.5 17 7 19T12 19T17 19T22 19"/>
+            <path d="M2 22Q4.5 20 7 22T12 22T17 22T22 22"/>
+          </svg>
+
+          <span class="research-category">
+            Current Studies
+          </span>
+
+        </div>
+
+        <h3>Climate Change &amp; Resilience</h3>
+
+        <p>
+          Climate change adaptation and mitigation, vulnerability
+          assessment, environmental governance and resilience
+          planning for communities and industries.
+        </p>
+
+      </article>
+
+
+      <!-- 07.4 GEOSPATIAL INTELLIGENCE -->
+
+      <article class="research-card">
+
+        <div class="research-card-top">
+
+          <svg class="research-icon"
+               viewBox="0 0 24 24"
+               aria-hidden="true">
+            <path d="M8 6L2 9L12 14L22 9L16 6"/>
+            <path d="M2 13L12 18L22 13"/>
+            <path d="M2 17L12 22L22 17"/>
+            <path d="M16 5C16 8 12 11 12 11
+                     S8 8 8 5A4 4 0 1 1 16 5Z"/>
+            <circle cx="12" cy="5" r="1"/>
+          </svg>
+
+          <span class="research-category">
+            Developing Skills
+          </span>
+
+        </div>
+
+        <h3>Geospatial Intelligence &amp; Earth Observation</h3>
+
+        <p>
+          Developing capabilities in GIS, remote sensing,
+          spatial data analysis, environmental mapping and
+          Earth observation for climate-related applications.
+        </p>
+
+      </article>
+
+
+      <!-- 07.5 CRITICAL INFRASTRUCTURE -->
+
+      <article class="research-card">
+
+        <div class="research-card-top">
+
+          <svg class="research-icon"
+               viewBox="0 0 24 24"
+               aria-hidden="true">
+            <path d="M2 14H22"/>
+            <path d="M3 14C3 3 21 3 21 14"/>
+            <path d="M7 8V14"/>
+            <path d="M12 6V14"/>
+            <path d="M17 8V14"/>
+            <path d="M5 14L4 18"/>
+            <path d="M19 14L20 18"/>
+            <path d="M2 21Q4.5 19 7 21T12 21T17 21T22 21"/>
+          </svg>
+
+          <span class="research-category">
+            Current Research
+          </span>
+
+        </div>
+
+        <h3>Critical Infrastructure Resilience</h3>
+
+        <p>
+          Investigating flood exposure of road infrastructure
+          and exploring how geospatial evidence can inform
+          climate risk assessment and infrastructure planning.
+        </p>
+
+      </article>
+
+
+      <!-- 07.6 DIGITAL TRANSFORMATION -->
+
+      <article class="research-card">
+
+        <div class="research-card-top">
+
+          <svg class="research-icon"
+               viewBox="0 0 24 24"
+               aria-hidden="true">
+            <rect x="6" y="6" width="12" height="12" rx="2"/>
+            <rect x="9" y="9" width="6" height="6" rx="1"/>
+            <path d="M9 2V6M15 2V6"/>
+            <path d="M9 18V22M15 18V22"/>
+            <path d="M2 9H6M2 15H6"/>
+            <path d="M18 9H22M18 15H22"/>
+          </svg>
+
+          <span class="research-category">
+            Future Research Interest
+          </span>
+
+        </div>
+
+        <h3>Digital Transformation &amp; Applied AI</h3>
+
+        <p>
+          Exploring the potential of artificial intelligence,
+          automation and data-driven approaches to support
+          environmental decision-making and climate risk analysis.
+        </p>
+
+      </article>
+
     </div>
 
   </div>
