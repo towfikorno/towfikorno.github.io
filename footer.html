@@ -1,0 +1,96 @@
+<footer id="mti-footer" aria-label="Site footer">
+  <svg class="mt-contours" aria-hidden="true" viewBox="0 0 640 240" fill="none" stroke="currentColor">
+    <defs><path id="mt-line" d="M-20 0 C100 -65 124 120 258 62 S384 -10 465 68 S590 169 686 96"/></defs>
+    <g>
+      <use href="#mt-line" y="-90"/>
+      <use href="#mt-line" y="-75"/>
+      <use href="#mt-line" y="-60"/>
+      <use href="#mt-line" y="-45"/>
+      <use href="#mt-line" y="-30"/>
+      <use href="#mt-line" y="-15"/>
+      <use href="#mt-line" y="0"/>
+      <use href="#mt-line" y="15"/>
+      <use href="#mt-line" y="30"/>
+      <use href="#mt-line" y="45"/>
+      <use href="#mt-line" y="60"/>
+      <use href="#mt-line" y="75"/>
+      <use href="#mt-line" y="90"/>
+      <use href="#mt-line" y="105"/>
+      <use href="#mt-line" y="120"/>
+      <use href="#mt-line" y="135"/>
+    </g>
+  </svg>
+  <div class="mt-inner">
+    <div class="mt-intro">
+      <div>
+        <h2>Get in Touch</h2>
+        <p>I welcome conversations about climate research, sustainable industry and geospatial analysis.</p>
+      </div>
+      <a href="#top" class="mt-top" aria-label="Back to top" title="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11l8-8 8 8"/></svg>
+      </a>
+    </div>
+    <div class="mt-columns">
+      <div>
+        <h3>Md. Towfikul Islam</h3>
+        <p>Geographer &amp; Development Professional</p>
+        <p class="mt-row">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Bavaria, Germany
+        </p>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <a class="mt-row" href="mailto:towfikul.islam101@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+          <span>towfikul.islam101@gmail.com</span>
+        </a>
+        <a class="mt-row" href="https://www.linkedin.com/in/towfiq-orno/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7m0-10v.1M11 10v7m0-4a3 3 0 0 1 6 0v4"/></svg>
+          LinkedIn ↗
+        </a>
+        <a class="mt-row" href="https://github.com/towfikorno" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-3c-3 1-4-1-5-2m5 5v-4l1-2C4 15 3 10 5 7L5 3l4 2a11 11 0 0 1 6 0l4-2v4c2 3 1 8-5 9l1 2v4"/></svg>
+          GitHub · towfikorno ↗
+        </a>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Quick Links</h3>
+        <div class="mt-links">
+          <a href="about.html">About</a>
+          <a href="research.html">Research</a>
+          <a href="experience.html">Experience</a>
+          <a href="projects.html">Projects</a>
+          <a href="cv.html">CV</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+    <div class="mt-bottom">
+      <span>© <span id="mt-year">2026</span> Md. Towfikul Islam</span>
+      <span>Built with Quarto · Hosted on GitHub Pages</span>
+      <details>
+        <summary>Image credits</summary>
+        <p>The Bangladesh, Germany and flood exposure scenes are AI-generated illustrations. The globe was created in R using Natural Earth boundaries.</p>
+      </details>
+    </div>
+  </div>
+</footer>
+<script>
+(() => {
+  const footer = document.getElementById("mti-footer");
+  footer.querySelector("#mt-year").textContent = new Date().getFullYear();
+  const header = document.querySelector("#quarto-header .navbar-brand");
+  footer.querySelector(".mt-top").addEventListener("click", event => {
+    event.preventDefault();
+    window.scrollTo({top: 0, behavior: "instant"});
+    if (header) header.focus({preventScroll:true});
+  });
+  const offset = document.querySelector('meta[name="quarto:offset"]')?.content;
+  if (offset && /^(\.\.\/)+$/.test(offset)) {
+    footer.querySelectorAll(".mt-links a").forEach(a => {
+      a.href = offset + a.getAttribute("href");
+    });
+  }
+})();
+</script>
