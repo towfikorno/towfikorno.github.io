@@ -1,0 +1,18 @@
+# RStudio local settings
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Quarto generated files
+.quarto/
+_site/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and sensitive configuration files
+.env
+.Renviron
