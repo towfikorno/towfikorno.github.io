@@ -16,3 +16,6 @@ desktop.ini
 # Environment and sensitive configuration files
 .env
 .Renviron
+
+/.quarto/
+**/*.quarto_ipynb

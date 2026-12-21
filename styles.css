@@ -1,1 +1,664 @@
-/* css styles */
+/* =========================================
+   01. WEBSITE COLOUR PALETTE
+   ========================================= */
+
+:root {
+  --primary: #062622;
+  --secondary: #031C19;
+  --accent: #D4FC32;
+  --green: #347A35;
+  --text: #172B29;
+  --background: #FFFFFF;
+  --light: #F7F9F8;
+}
+
+
+/* =========================================
+   02. GLOBAL TYPOGRAPHY
+   ========================================= */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background-color: var(--background);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: var(--primary);
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+h2 {
+  font-size: 1.6rem;
+  border-bottom: none;
+  margin-top: 2rem;
+}
+
+
+/* =========================================
+   03. NAVIGATION BAR
+   ========================================= */
+
+.navbar {
+  background-color: var(--primary) !important;
+  padding: 14px 4%;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--background) !important;
+}
+
+.navbar .nav-link {
+  color: var(--background) !important;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 6px;
+  transition: color 0.2s ease;
+}
+
+
+/* =========================================
+   04. NAVIGATION INTERACTION
+   ========================================= */
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+  color: var(--accent) !important;
+}
+
+.navbar .nav-link.active {
+  color: var(--accent) !important;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 8px;
+}
+
+
+/* =========================================
+   05. CONTENT LINKS
+   ========================================= */
+
+main a {
+  color: var(--green);
+}
+
+main a:hover {
+  color: var(--primary);
+}
+
+
+/* =========================================
+   06. MOBILE RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 16px;
+  }
+
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+
+  .navbar {
+    padding: 12px 3%;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+}
+
+/* =========================================
+   08. GEOSPATIAL HERO SECTION
+   ========================================= */
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 78vh;
+
+  display: flex;
+  align-items: center;
+
+  box-sizing: border-box;
+  padding: 80px 6%;
+
+  background-color: #031C19;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(3, 28, 25, 0.85) 0%,
+      rgba(3, 28, 25, 0.70) 35%,
+      rgba(3, 28, 25, 0.25) 65%,
+      rgba(3, 28, 25, 0.05) 100%
+    ),
+    url("assets/images/hero-delta.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* =========================================
+   09. HERO CONTENT
+   ========================================= */
+
+.hero-content {
+  width: 58%;
+  max-width: 860px;
+
+  padding-left: 28px;
+  border-left: 5px solid var(--accent);
+
+  box-sizing: border-box;
+}
+
+.hero-name {
+  font-size: clamp(2.5rem, 4.5vw, 5rem);
+  font-weight: 800;
+  line-height: 1.1;
+
+  color: #FFFFFF;
+
+  letter-spacing: -1.5px;
+  margin: 0 0 20px 0;
+}
+
+.hero-tagline {
+  font-size: clamp(1rem, 1.3vw, 1.35rem);
+  font-weight: 700;
+
+  color: var(--accent);
+
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  font-size: clamp(1rem, 1.2vw, 1.25rem);
+  font-weight: 400;
+
+  color: #FFFFFF;
+
+  max-width: 680px;
+  line-height: 1.65;
+  margin-bottom: 18px;
+}
+
+
+/* =========================================
+   10. HERO BUTTONS
+   ========================================= */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+
+  margin-top: 35px;
+}
+
+.hero-primary {
+  display: inline-block;
+
+  background-color: var(--accent);
+  color: var(--secondary) !important;
+
+  padding: 14px 28px;
+  border-radius: 6px;
+
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none !important;
+
+  transition: background-color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.hero-primary:hover {
+  background-color: #E5FF82;
+  transform: translateY(-3px);
+}
+
+.hero-secondary {
+  color: #FFFFFF !important;
+
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none !important;
+
+  transition: color 0.3s ease;
+}
+
+.hero-secondary:hover {
+  color: var(--accent) !important;
+}
+
+.hero-buttons a:focus-visible {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 5px;
+}
+
+
+/* =========================================
+   11. RESPONSIVE HERO DESIGN
+   ========================================= */
+
+@media (max-width: 992px) {
+
+  .hero-content {
+    width: 80%;
+  }
+
+  .hero-section {
+    padding: 70px 5%;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    min-height: 75vh;
+    padding: 60px 6%;
+
+    background-image:
+      linear-gradient(
+        rgba(3, 28, 25, 0.80),
+        rgba(3, 28, 25, 0.74)
+      ),
+      url("assets/images/hero-delta.png");
+
+    background-position: 65% center;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding-left: 18px;
+    border-left-width: 3px;
+  }
+
+  .hero-name {
+    font-size: 2.4rem;
+  }
+
+  .hero-tagline {
+    font-size: 1rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    gap: 20px;
+    margin-top: 25px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-primary {
+    transition: none;
+  }
+
+  .hero-primary:hover {
+    transform: none;
+  }
+
+}
+/* =========================================
+   12. HOMEPAGE VISUAL REFINEMENTS
+   ========================================= */
+
+/* Compact navigation */
+
+.navbar {
+  padding: 10px 3% !important;
+}
+
+/* MTI monogram */
+
+.navbar .navbar-brand .navbar-title {
+  display: inline-block;
+  position: relative;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  padding-bottom: 8px;
+}
+
+/* Replace previous underline */
+
+.navbar-brand::after {
+  display: none;
+}
+
+/* Lime-green monogram underline */
+
+.navbar-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 75%;
+  height: 4px;
+  background-color: #D4FC32;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.navbar-title:hover::after {
+  width: 100%;
+}
+
+/* Improve paragraph readability */
+
+.hero-description {
+  max-width: 620px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =========================================
+   13. PROFESSIONAL EXPERIENCE
+   ========================================= */
+
+.experience-section {
+  background-color: #FFFFFF;
+  padding: 45px 4%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1.1fr repeat(4, 1fr);
+  align-items: stretch;
+  max-width: 1800px;
+  margin: 0 auto;
+}
+
+.experience-heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-right: 20px;
+}
+
+.experience-heading h2 {
+  font-size: clamp(1.4rem, 1.8vw, 2rem);
+  font-weight: 800;
+  color: #062622;
+  line-height: 1.2;
+  margin: 0;
+  border: none;
+}
+
+.section-accent {
+  width: 65px;
+  height: 5px;
+  background-color: #D4FC32;
+  margin-top: 16px;
+  border-radius: 3px;
+}
+
+
+/* =========================================
+   14. EXPERIENCE ITEMS
+   ========================================= */
+
+.experience-item {
+  padding: 10px 24px;
+  border-left: 1px solid #D5DEDB;
+}
+
+.experience-item h3 {
+  font-size: 1.1rem;
+  font-weight: 750;
+  color: #062622;
+  margin: 0 0 10px;
+  line-height: 1.3;
+}
+
+.experience-item p {
+  font-size: 0.95rem;
+  color: #344A45;
+  line-height: 1.55;
+  margin: 0;
+}
+
+
+/* =========================================
+   15. RESPONSIVE EXPERIENCE LAYOUT
+   ========================================= */
+
+@media (max-width: 1200px) {
+
+  .experience-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .experience-heading {
+    grid-column: 1 / -1;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .experience-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .experience-section {
+    padding: 35px 6%;
+  }
+
+  .experience-item {
+    padding: 5px 16px;
+    border-left: 3px solid #D4FC32;
+  }
+
+}
+
+
+/* =========================================
+   16. PROFESSIONAL EXPERIENCE ICONS
+   ========================================= */
+
+.experience-icon {
+  display: block;
+  width: 42px;
+  height: 42px;
+
+  fill: none;
+  stroke: #347A35;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  margin-bottom: 16px;
+
+  transition: transform 0.3s ease,
+              stroke 0.3s ease;
+}
+
+.experience-item:hover .experience-icon {
+  stroke: #062622;
+  transform: translateY(-4px);
+}
+
+@media (max-width: 768px) {
+
+  .experience-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 12px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .experience-icon {
+    transition: none;
+  }
+
+  .experience-item:hover .experience-icon {
+    transform: none;
+  }
+
+}
+
+/* =========================================
+   17. PROFESSIONAL ACHIEVEMENTS
+   ========================================= */
+
+.achievements-section {
+  background-color: var(--primary);
+
+  background-image:
+    linear-gradient(
+      120deg,
+      #031C19 0%,
+      #0A352E 50%,
+      #031C19 100%
+    );
+
+  width: 100%;
+  padding: 55px 5%;
+  box-sizing: border-box;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  max-width: 1700px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.achievement-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 15px 20px;
+
+  border-right: 1px solid
+    rgba(255, 255, 255, 0.22);
+}
+
+.achievement-item:last-child {
+  border-right: none;
+}
+
+
+/* =========================================
+   18. ACHIEVEMENT TYPOGRAPHY
+   ========================================= */
+
+.achievement-number {
+  font-size: clamp(2.2rem, 3.5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1px;
+
+  color: var(--accent);
+  margin-bottom: 12px;
+
+  transition: transform 0.3s ease;
+}
+
+.achievement-label {
+  font-size: clamp(0.95rem, 1.2vw, 1.2rem);
+  font-weight: 500;
+  line-height: 1.5;
+
+  color: #FFFFFF;
+}
+
+.achievement-item:hover .achievement-number {
+  transform: translateY(-4px);
+}
+
+
+/* =========================================
+   19. RESPONSIVE ACHIEVEMENTS
+   ========================================= */
+
+@media (max-width: 992px) {
+
+  .achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 30px;
+  }
+
+  .achievement-item:nth-child(2) {
+    border-right: none;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .achievements-section {
+    padding: 35px 5%;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+    row-gap: 15px;
+  }
+
+  .achievement-item {
+    border-right: none;
+    border-bottom: 1px solid
+      rgba(255, 255, 255, 0.20);
+    padding: 22px 10px;
+  }
+
+  .achievement-item:last-child {
+    border-bottom: none;
+  }
+
+  .achievement-number {
+    font-size: 2.5rem;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .achievement-number {
+    transition: none;
+  }
+
+  .achievement-item:hover .achievement-number {
+    transform: none;
+  }
+
+}

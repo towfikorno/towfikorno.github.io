@@ -1,16 +1,212 @@
 ---
-title: "Md. Towfikul Islam"
+pagetitle: "Md. Towfikul Islam"
+page-layout: custom
 toc: false
+resources:
+  - assets/images/hero-delta.png
 ---
 
-## Climate Risk | Infrastructure Resilience | Geospatial Analytics
+```{=html}
+<!-- SECTION 01: HERO -->
 
-I am a master's student in Climate Change Management at Hochschule Weihenstephan-Triesdorf (HSWT), Germany, with over ten years of professional experience in international development, sustainability and occupational safety.
+<section class="hero-section">
 
-My research interests include climate change adaptation, critical infrastructure resilience, geospatial risk assessment and the application of artificial intelligence in climate risk analysis.
+  <div class="hero-content">
 
-## Current Research Activities
+    <h1 class="hero-name">
+      Md. Towfikul Islam
+    </h1>
 
-- Flood Exposure of Road Infrastructure in Bavaria, Germany
-- Geospatial Climate Risk Assessment
-- Climate Change Adaptation and Infrastructure Resilience
+    <p class="hero-tagline">
+      Sustainable Development | Climate Change | Geospatial Intelligence
+    </p>
+
+    <p class="hero-description">
+      I am a geographer and development professional with over
+      a decade of experience in international development cooperation,
+      sustainability, occupational health and safety, private sector
+      development and institutional capacity building.
+    </p>
+
+    <p class="hero-description">
+      Currently pursuing an MSc in Climate Change Management at
+      HSWT, Germany, I am expanding my expertise in climate risk,
+      infrastructure resilience and geospatial analytics.
+    </p>
+
+    <div class="hero-buttons">
+
+      <a href="projects.html" class="hero-primary">
+        Explore Projects
+      </a>
+
+      <a href="experience.html" class="hero-secondary">
+        My Experience →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- SECTION 02: PROFESSIONAL EXPERIENCE -->
+
+<section class="experience-section">
+
+  <div class="experience-grid">
+
+    <div class="experience-heading">
+      <h2>Professional<br>Experience</h2>
+      <div class="section-accent"></div>
+    </div>
+
+
+    <!-- 02.1 GIZ BANGLADESH -->
+
+    <div class="experience-item">
+
+      <!-- Environmental sustainability icon -->
+
+      <svg class="experience-icon"
+           viewBox="0 0 24 24"
+           aria-hidden="true">
+        <path d="M20 3C10 3 4 7 4 14
+                 C4 18 7 21 11 21
+                 C18 21 21 13 20 3Z"/>
+        <path d="M3 22L15 10"/>
+        <path d="M9 16L9 11"/>
+        <path d="M12 13L17 13"/>
+      </svg>
+
+      <h3>GIZ Bangladesh</h3>
+
+      <p>
+        Environmental sustainability, resource efficiency,
+        cleaner production and institutional development.
+      </p>
+
+    </div>
+
+
+    <!-- 02.2 RMG SUSTAINABILITY COUNCIL -->
+
+    <div class="experience-item">
+
+      <!-- Occupational safety helmet icon -->
+
+      <svg class="experience-icon"
+           viewBox="0 0 24 24"
+           aria-hidden="true">
+        <path d="M3 17V14A9 9 0 0 1 9 5"/>
+        <path d="M15 5A9 9 0 0 1 21 14V17"/>
+        <path d="M9 11V4H15V11"/>
+        <rect x="2" y="17"
+              width="20" height="3" rx="1"/>
+      </svg>
+
+      <h3>RMG Sustainability Council</h3>
+
+      <p>
+        Environmental compliance, occupational safety
+        and health, risk management and capacity development.
+      </p>
+
+    </div>
+
+
+    <!-- 02.3 BANGLADESH ACCORD FOUNDATION -->
+
+    <div class="experience-item">
+
+      <!-- Industrial safety icon -->
+
+      <svg class="experience-icon"
+           viewBox="0 0 24 24"
+           aria-hidden="true">
+        <path d="M2 21V10L9 6V12L16 8V21Z"/>
+        <path d="M16 21H22L20 3H17L16 12"/>
+        <path d="M5 16V18"/>
+        <path d="M9 16V18"/>
+        <path d="M13 16V18"/>
+      </svg>
+
+      <h3>Bangladesh Accord Foundation</h3>
+
+      <p>
+        Industrial safety, environmental risk identification,
+        chemical safety and corrective action monitoring.
+      </p>
+
+    </div>
+
+
+    <!-- 02.4 DEVELOPMENT RESEARCH INITIATIVE -->
+
+    <div class="experience-item">
+
+      <!-- Research and data analysis icon -->
+
+      <svg class="experience-icon"
+           viewBox="0 0 24 24"
+           aria-hidden="true">
+        <path d="M3 3V21H21"/>
+        <path d="M7 17V12"/>
+        <path d="M12 17V8"/>
+        <path d="M17 17V5"/>
+        <path d="M6 9L11 5L15 6L20 2"/>
+      </svg>
+
+      <h3>Development Research Initiative</h3>
+
+      <p>
+        Socio-economic research, field investigations,
+        data analysis and sustainable development research.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SECTION 03: PROFESSIONAL ACHIEVEMENTS -->
+
+<section class="achievements-section"
+         aria-label="Professional achievements">
+
+  <div class="achievements-grid">
+
+    <div class="achievement-item">
+      <div class="achievement-number">10+ Years</div>
+      <div class="achievement-label">
+        Professional Experience
+      </div>
+    </div>
+
+    <div class="achievement-item">
+      <div class="achievement-number">2,000+</div>
+      <div class="achievement-label">
+        Factories in Programme Scope
+      </div>
+    </div>
+
+    <div class="achievement-item">
+      <div class="achievement-number">6,500+</div>
+      <div class="achievement-label">
+        Training Participants Reached
+      </div>
+    </div>
+
+    <div class="achievement-item">
+      <div class="achievement-number">€1M+</div>
+      <div class="achievement-label">
+        Budget Oversight
+      </div>
+    </div>
+
+  </div>
+
+</section>
+```

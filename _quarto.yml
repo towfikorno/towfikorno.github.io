@@ -3,11 +3,40 @@ project:
 
 website:
   title: "Md. Towfikul Islam"
+  site-url: "https://towfikulislam.com"
+  description: "Sustainable Development, Climate Change and Geospatial Intelligence"
+  search: false
+
   navbar:
-    left:
+    title: "MTI"
+    background: "#062622"
+    foreground: "#FFFFFF"
+    pinned: true
+
+    right:
       - href: index.qmd
         text: Home
-      - about.qmd
+
+      - href: about.qmd
+        text: About
+
+      - href: experience.qmd
+        text: Experience
+
+      - href: research.qmd
+        text: Research
+
+      - href: projects.qmd
+        text: Projects
+
+      - href: insights.qmd
+        text: Insights
+
+      - href: cv.qmd
+        text: CV
+
+      - href: contact.qmd
+        text: Contact
 
 format:
   html:
@@ -15,7 +44,4 @@ format:
       - cosmo
       - brand
     css: styles.css
-    toc: true
-
-
-
+    toc: false
