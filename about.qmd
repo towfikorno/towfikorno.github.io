@@ -102,7 +102,7 @@ resources:
 <section class="bio-wrap bio-bar">
   <div>
     <h2>Research Direction</h2>
-    <p>I’m investigating which roads in Freising lie within mapped flood zones.</p>
+    <p>I used QGIS and R to compare road and railway flood exposure across Landkreis Freising. I’m interested in how this kind of analysis can help planners identify transport links that warrant closer inspection.</p>
   </div>
   <a class="bio-more" href="research.html">Explore Research →</a>
 </section>

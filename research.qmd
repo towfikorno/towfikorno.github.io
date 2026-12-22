@@ -1,6 +1,6 @@
 ---
 pagetitle: "Research | Md. Towfikul Islam"
-description: "Research on road exposure to flooding in Freising, climate adaptation and geospatial analysis."
+description: "Research on road and railway exposure to flooding in Freising, climate adaptation and geospatial analysis."
 page-layout: custom
 toc: false
 css: research.css
@@ -10,49 +10,41 @@ css: research.css
 <div class="mti-study">
   <header class="rs-wrap rs-intro">
     <h1>Research</h1>
-    <p>I study how flooding affects road infrastructure and how spatial analysis can inform climate adaptation.</p>
+    <p>I study how flooding affects transport infrastructure and how spatial analysis can inform climate adaptation.</p>
   </header>
 
   <section class="rs-wrap rs-study" id="flood-exposure" aria-labelledby="rs-current">
     <div class="rs-meta">
-      <h2 id="rs-current">Current research</h2>
-      <span>Literature review</span>
+      <h2 id="rs-current">Independent research</h2>
+      <span>Published on GitHub</span>
     </div>
     <div class="rs-grid">
       <div>
-        <h3>Flood Exposure of Road Infrastructure in Freising</h3>
+        <h3>Road and Railway Flood Exposure in Landkreis Freising</h3>
         <p class="rs-place">Bavaria, Germany <span>·</span> Independent study</p>
-        <p>Which road segments intersect mapped flood zones? I’m reviewing how researchers measure the length and proportion of a road network exposed to flooding.</p>
-        <a class="rs-link" href="projects.html">View project →</a>
+        <p>How does the picture change when we compare kilometres with percentages? Across 24 municipalities, roads had more kilometres inside the modelled flood zone, while railways had a larger share of their network inside it.</p>
+        <a class="rs-link" href="projects.html">View findings and methods →</a>
       </div>
       <figure>
-        <!-- Schematic only. The roads, water and flood zone are illustrative. -->
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="rs-map-title rs-map-desc">
-          <title id="rs-map-title">Roads crossing a river and flood zone</title>
-          <desc id="rs-map-desc">Conceptual diagram. Dark green roads cross a pale blue flood zone around a winding river. The diagram does not represent actual locations in Freising.</desc>
-          <defs>
-            <pattern id="rs-streets" width="104" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(-19)">
-              <path d="M0 0H104V90H0ZM0 28H104M0 63H65M30 0V28M65 28V90M84 0V28M12 63V90" fill="none" stroke="#cdd4ce" stroke-width="1.1"/>
-            </pattern>
-            <pattern id="rs-blocks" width="88" height="68" patternUnits="userSpaceOnUse" patternTransform="rotate(23)">
-              <path d="M0 0H88V68H0ZM0 36H88M30 0V68M57 36V68" fill="none" stroke="#c7cfc9" stroke-width="1"/>
-            </pattern>
-          </defs>
-          <rect width="480" height="300" fill="#faf9f5"/>
-          <path d="M0 0H480V300H0Z" fill="url(#rs-streets)"/>
-          <path d="M230 0H480V300H265Q320 180 230 0" fill="#f7f8f3"/>
-          <path d="M230 0H480V300H265Q320 180 230 0" fill="url(#rs-blocks)"/>
-          <g fill="none" stroke="#b8c5bb" stroke-width="2">
-            <path d="M10 -5Q60 115 207 90T430 218L485 230M230 0Q320 180 265 300M-5 210Q130 200 250 305M360 -5Q300 150 475 144"/>
-          </g>
-          <path d="M-5 205C60 230 55 163 120 165S196 202 220 145S272 67 330 64S390 80 427 0H490V77C451 84 455 157 374 151S317 132 286 210S194 277 151 254S96 304 35 304H-5Z" fill="#b3ddfc" opacity=".8"/>
-          <path d="M-10 254C62 277 72 192 130 210S227 260 258 166S336 122 384 105S446 33 490 26" fill="none" stroke="#56a8df" stroke-width="15"/>
-          <g fill="none" stroke="#11513c" stroke-width="3.5" stroke-linecap="round">
-            <path d="M-5 133C55 113 99 100 149 124S204 178 262 174S381 210 490 259"/>
-            <path d="M128 -8Q153 48 137 119M365 305Q363 236 392 217T444 124L486 100M204 305Q152 238 172 139"/>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-labelledby="share-title share-desc">
+          <title id="share-title">Share of mapped network within the flood extent</title>
+          <desc id="share-desc">Roads 14.58 percent. Railways 27.58 percent. Both bars use the same zero to thirty percent scale.</desc>
+          <rect width="400" height="225" rx="6" fill="#eff7f0"/>
+          <g font-family="Segoe UI, Arial, sans-serif" fill="#062622" font-size="16">
+            <text x="20" y="32" font-weight="700">Share within the flood extent</text>
+            <text x="20" y="66">Roads</text>
+            <text x="380" y="66" text-anchor="end" font-weight="700">14.58%</text>
+            <rect x="20" y="78" width="360" height="15" fill="#d7e7db"/>
+            <rect x="20" y="78" width="174.96" height="15" fill="#347a35"/>
+            <text x="20" y="129">Railways</text>
+            <text x="380" y="129" text-anchor="end" font-weight="700">27.58%</text>
+            <rect x="20" y="141" width="360" height="15" fill="#d7e7db"/>
+            <rect x="20" y="141" width="330.96" height="15" fill="#075044"/>
+            <path d="M20 171H380M20 171v5M140 171v5M260 171v5M380 171v5" stroke="#718a80" fill="none"/>
+            <g font-size="14"><text x="20" y="197">0%</text><text x="140" y="197" text-anchor="middle">10%</text><text x="260" y="197" text-anchor="middle">20%</text><text x="380" y="197" text-anchor="end">30%</text></g>
           </g>
         </svg>
-        <figcaption>Conceptual illustration · No study results</figcaption>
+        <figcaption>Share of mapped length overlapping the modelled 100-year river flood extent. <a href="https://github.com/towfikorno/freising-transport-flood-exposure#findings">Source on GitHub ↗</a></figcaption>
       </figure>
     </div>
   </section>

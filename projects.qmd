@@ -1,5 +1,64 @@
 ---
-title: "Projects"
+pagetitle: "Projects | Md. Towfikul Islam"
+description: "Road and railway exposure to modelled river flooding across 24 municipalities in Landkreis Freising, Germany."
+page-layout: custom
 toc: false
+css: projects.css
 ---
 
+```{=html}
+<div class="portfolio-p01">
+  <header class="p01-wrap"><h1>Projects</h1></header>
+  <article id="flood-exposure">
+    <div class="p01-wrap p01-intro">
+      <div class="p01-meta">
+        <span>P01 &nbsp; / &nbsp; Independent study</span>
+        <span>Published on GitHub · December 2026</span>
+      </div>
+      <h2>Road and Railway Flood Exposure in Landkreis Freising</h2>
+      <p class="p01-place">Bavaria, Germany · 24 municipalities · QGIS and R</p>
+      <p>How much of the district’s road and railway network lies within the modelled extent of a 100-year river flood?</p>
+      <a class="p01-button" href="https://github.com/towfikorno/freising-transport-flood-exposure" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+    </div>
+
+    <section class="p01-results" id="findings">
+      <div class="p01-wrap">
+        <h3>Key Findings</h3>
+        <table aria-label="District-wide overlap with the modelled 100-year river flood extent">
+          <thead><tr><th scope="col">Network</th><th scope="col">Length within flood extent</th><th scope="col">Share of mapped length</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Roads</th><td>392.25 km</td><td>14.58%</td></tr>
+            <tr><th scope="row">Railways</th><td>42.98 km</td><td>27.58%</td></tr>
+          </tbody>
+        </table>
+        <p>Roads accounted for more exposed kilometres. Railways had a higher share of their network inside the flood zone, at just over one quarter.</p>
+        <p class="p01-note">The analysis measures overlap on a map. It cannot establish whether a particular road or railway would be underwater or closed.</p>
+      </div>
+    </section>
+
+    <section class="p01-wrap p01-details">
+      <h3>Project Details</h3>
+      <details open>
+        <summary>Methodology</summary>
+        <p>I prepared the transport and flood layers in QGIS, then used R to measure the parts of each line inside the modelled flood extent. I calculated exposed length, percentage of network length and exposed kilometres per square kilometre for the district and its municipalities.</p>
+      </details>
+      <details>
+        <summary>Data sources</summary>
+        <p>I combined OpenStreetMap roads and railways with Bavarian administrative boundaries and the JRC–Copernicus 100-year river flood depth model (RP100, version 3.1.1). I excluded permanent water from the flood footprint.</p>
+        <p><a href="https://github.com/towfikorno/freising-transport-flood-exposure/blob/main/DATA_SOURCES.md">Data sources, attribution and licences ↗</a></p>
+      </details>
+      <details>
+        <summary>Sensitivity checks and limitations</summary>
+        <p>When I excluded mapped bridges and tunnels, the district-wide exposed share changed from 14.58% to 14.44% for roads and from 27.58% to 27.84% for railways. Small changes at district level can still conceal uncertainty at individual crossings.</p>
+        <p>Only 10 of the 24 municipalities had mapped railway lines. For the other 14, the railway exposure percentage is undefined.</p>
+      </details>
+      <details>
+        <summary>Report and reproducibility</summary>
+        <p>The repository includes prepared spatial inputs, R scripts and documentation. The README explains how to reproduce the analysis and where to find the final report, figures and municipal results.</p>
+        <p><a href="https://github.com/towfikorno/freising-transport-flood-exposure#reproduce-the-analysis">Reproduce the analysis ↗</a></p>
+      </details>
+      <a class="p01-more" href="research.html#interests">Explore research interests →</a>
+    </section>
+  </article>
+</div>
+```

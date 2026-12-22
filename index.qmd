@@ -126,9 +126,9 @@ resources:
         <figcaption class="mh-credit">AI-generated conceptual illustration</figcaption>
       </figure>
       <div>
-        <p class="mh-label">Research in Progress · Literature Review</p>
-        <h3>Flood Exposure of Road Infrastructure in Bavaria</h3>
-        <p>Which roads in Freising lie within mapped flood zones?</p>
+        <p class="mh-label">Independent study · Published on GitHub</p>
+        <h3>Road and Railway Flood Exposure in Landkreis Freising</h3>
+        <p>I used QGIS and R to measure road and railway exposure to a modelled 100-year river flood across 24 municipalities.</p>
         <a href="projects.html">View project →</a>
       </div>
     </div>
