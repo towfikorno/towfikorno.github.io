@@ -1,0 +1,380 @@
+/* Homepage only. Navigation and footer use the shared styles. */
+.mti-home {
+  --pine: #062622;
+  --lime: #d4fc32;
+  --rule: #d3ded9;
+  color: #233b36;
+  background: white;
+  font: 400 16px/1.5 "Segoe UI", Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+.mti-home * { box-sizing: border-box; min-width: 0; }
+.mti-home :is(h1,h2,h3,p,figure) { margin: 0; padding: 0; border: 0; }
+.mti-home :is(h1,h2,h3) { color: var(--pine); line-height: 1.18; font-weight: 750; }
+.mti-home h2 { font-size: clamp(24px,2vw,28px); }
+.mti-home h3 { font-size: 20px; }
+.mti-home img { display: block; width: 100%; object-fit: cover; }
+.mti-home a { color: #216333; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.mti-home a:hover { color: var(--pine); text-decoration-thickness: 2px; }
+.mti-home a:focus-visible { outline: 3px solid #347a35; outline-offset: 4px; }
+.mti-home .mh-wrap { width: min(89%,1160px); margin-inline: auto; }
+.mti-home .mh-button {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 8px 17px; min-height: 42px; border: 1px solid currentColor;
+  border-radius: 5px; text-decoration: none; text-align: center;
+}
+.mti-home .mh-button:hover { color: white; background: var(--pine); }
+.mti-home :is(.mh-hero,.mh-gwi) :is(a,h1,h2) { color: white; }
+.mti-home :is(.mh-hero,.mh-gwi) a:focus-visible { outline-color: white; }
+.mti-home :is(.mh-hero,.mh-gwi) .mh-button:hover,
+.mti-home .mh-hero .mh-primary { color: var(--pine); background: var(--lime); border-color: var(--lime); }
+.mti-home .mh-hero .mh-primary:hover { background: white; border-color: white; }
+
+/* Short introduction with the original delta image */
+.mti-home .mh-hero {
+  color: white; padding-block: clamp(36px,4vw,60px);
+  background: linear-gradient(90deg,#031c19 0%,rgba(3,28,25,.94) 32%,rgba(3,28,25,.70) 50%,rgba(3,28,25,.05) 80%),
+    url("assets/images/hero-delta.webp") center / cover no-repeat #031c19;
+}
+.mti-home h1 { font-size: clamp(32px,3.3vw,46px); letter-spacing: -1px; }
+.mti-home .mh-tagline { color: var(--lime); font-weight: 600; margin-top: 7px; }
+.mti-home .mh-intro { max-width: 44ch; margin-top: 13px; font-size: 17px; }
+.mti-home .mh-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 20px; }
+.mti-home .mh-actions a + a:hover { color: var(--lime); }
+
+/* Highlights and portrait */
+.mti-home .mh-stats {
+  display: grid; grid-template-columns: repeat(4,1fr); text-align: center;
+  padding-block: 24px; border-bottom: 1px solid var(--rule);
+}
+.mti-home .mh-stats p { font-size: 15px; padding-inline: 8px; }
+.mti-home .mh-stats p + p { border-left: 1px solid var(--rule); }
+.mti-home .mh-stats strong { display: block; color: var(--pine); font-size: clamp(23px,2vw,29px); line-height: 1.25; margin-bottom: 3px; }
+.mti-home .mh-profile, .mti-home .mh-project .mh-wrap {
+  display: grid; grid-template-columns: 132px 1fr; gap: 32px;
+  align-items: center; padding-block: 26px;
+}
+.mti-home .mh-profile img { aspect-ratio: 4/5; object-position: center 24%; border-radius: 4px; }
+.mti-home .mh-profile p { margin: 9px 0 12px; max-width: 80ch; }
+
+/* Affiliation */
+.mti-home .mh-gwi { background: linear-gradient(110deg,#031c19,#09342d); color: white; scroll-margin-top: 105px; }
+.mti-home .mh-gwi .mh-wrap { display: grid; grid-template-columns: 1fr 132px auto; align-items: center; gap: 4%; }
+.mti-home .mh-gwi .mh-wrap > div { padding: 18px 0; }
+.mti-home .mh-gwi h2 { font-size: 22px; margin: 4px 0; }
+.mti-home .mh-gwi p { font-size: 15px; }
+.mti-home .mh-label, .mti-home .mh-gwi .mh-label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #256136; }
+.mti-home .mh-gwi .mh-label { color: var(--lime); }
+.mti-home .mh-gwi img { height: auto; object-fit: contain; }
+
+/* Country thumbnails */
+.mti-home .mh-journey { padding-block: 30px 22px; }
+.mti-home :is(.mh-journey,.mh-project-heading) h2::after { content: ""; display: block; width: 48px; height: 4px; background: var(--lime); margin: 10px 0 20px; }
+.mti-home .mh-countries { display: grid; grid-template-columns: 1fr 1fr; }
+.mti-home .mh-countries article { display: grid; grid-template-columns: 45% 1fr; align-items: center; gap: 18px; padding-right: 24px; }
+.mti-home .mh-countries article + article { border-left: 1px solid var(--rule); padding: 0 0 0 24px; }
+.mti-home .mh-countries img { aspect-ratio: 2/1; }
+.mti-home .mh-countries p, .mti-home .mh-research p { margin-top: 5px; font-size: 15px; }
+.mti-home .mh-credit { font-size: 12px; font-style: italic; color: #50635c; margin-top: 6px; }
+
+/* Project and research */
+.mti-home .mh-project { background: #f0f8f2; }
+.mti-home .mh-project .mh-wrap { grid-template-columns: 32% 1fr; }
+.mti-home .mh-project img { aspect-ratio: 2.4/1; }
+.mti-home .mh-project h3 { font-size: clamp(21px,1.8vw,25px); margin: 6px 0; }
+.mti-home .mh-project a { display: inline-block; margin-top: 10px; }
+.mti-home .mh-research { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 24px; }
+.mti-home .mh-research a { flex-shrink: 0; }
+
+@media (max-width: 900px) {
+  .mti-home .mh-hero { background-image: linear-gradient(90deg,rgba(3,28,25,.96),rgba(3,28,25,.64)),url("assets/images/hero-delta.webp"); }
+  .mti-home .mh-countries { grid-template-columns: 1fr; gap: 16px; }
+  .mti-home .mh-countries article, .mti-home .mh-countries article + article { grid-template-columns: min(38%,215px) 1fr; padding: 0; border: 0; }
+  .mti-home .mh-gwi .mh-wrap { grid-template-columns: 1fr 110px; gap: 0 16px; padding-bottom: 18px; }
+  .mti-home .mh-gwi img { grid-area: 1/2/3/3; }
+  .mti-home .mh-gwi a { justify-self: start; }
+  .mti-home .mh-project img { aspect-ratio: 1.5; }
+}
+@media (max-width: 680px) {
+  .mti-home .mh-stats { grid-template-columns: 1fr 1fr; row-gap: 18px; }
+  .mti-home .mh-stats p:nth-child(3) { border: none; }
+  .mti-home .mh-profile { display: block; }
+  .mti-home .mh-profile img { width: 92px; float: left; margin: 0 18px 8px 0; }
+  .mti-home .mh-profile::after { content:""; display:block; clear:both; }
+  .mti-home .mh-project .mh-wrap { grid-template-columns: 1fr; gap: 14px; }
+  .mti-home .mh-project img { aspect-ratio: 2.3; max-height: 180px; }
+  .mti-home .mh-research { flex-direction: column; align-items: start; gap: 12px; }
+  .mti-home .mh-countries img { aspect-ratio: 1.35; }
+  .mti-home .mh-gwi .mh-wrap { grid-template-columns: 1fr 90px; gap: 0 8px; }
+  .mti-home .mh-gwi a { grid-column: 1/-1; }
+  .mti-home .mh-gwi img { grid-area: 1/2; }
+  .mti-home .mh-gwi h2, .mti-home h3 { font-size: 18px; }
+}
+
+/* Match the Journey and Featured Project headings. */
+.mti-home .mh-project .mh-project-heading { display:block; padding: 28px 0 0; }
+.mti-home .mh-project .mh-project-heading + .mh-wrap { padding-top: 0; }
+
+/* Inline profile disclosure */
+.mti-home .mh-full { margin: 0; }
+.mti-home .mh-full summary {
+  display: block; width: fit-content; cursor: pointer; list-style: none;
+  color: #216333; font-size: 15px; font-weight: 600;
+  text-decoration: underline; text-underline-offset: 4px;
+}
+.mti-home .mh-full summary::-webkit-details-marker { display:none; }
+.mti-home .mh-full summary:hover { color: var(--pine); }
+.mti-home .mh-full summary:focus-visible { outline: 2px solid #347a35; outline-offset: 4px; }
+.mti-home .mh-close, .mti-home .mh-full[open] .mh-read { display: none; }
+.mti-home .mh-full[open] .mh-close { display: inline; }
+.mti-home .mh-profile:has(.mh-full[open]) { grid-template-columns: clamp(165px,18vw,208px) 1fr; align-items:start; }
+.mti-home .mh-profile:has(.mh-full[open]) h2 + p { display:none; }
+.mti-home .mh-full[open] { margin-top: 10px; }
+.mti-home .mh-bio .about-highlight { color:#286536; font-size:17px; font-weight:650; margin-top:18px; }
+.mti-home .mh-bio p { max-width: 74ch; }
+@media (max-width:680px) {
+  .mti-home .mh-profile:has(.mh-full[open]) img { width:128px; }
+  .mti-home .mh-bio { clear:both; padding-top:1px; }
+}
+
+/* =========================================
+   HOMEPAGE VISUAL CORRECTIONS
+   ========================================= */
+
+/* Remove white gap below navigation */
+
+body:has(.mti-home) #quarto-content,
+body:has(.mti-home) main.content,
+body:has(.mti-home) main,
+.mti-home,
+.mti-home .mh-hero {
+  margin-top: 0 !important;
+}
+
+body:has(.mti-home) #quarto-content,
+body:has(.mti-home) main.content,
+body:has(.mti-home) main {
+  padding-top: 0 !important;
+}
+
+/* Restore dark achievement background */
+
+.mti-home .mh-stats {
+  width: 100%;
+  max-width: none;
+
+  background: linear-gradient(
+    110deg,
+    #031C19 0%,
+    #0A352E 50%,
+    #031C19 100%
+  );
+
+  padding: 28px 6%;
+  border-bottom: none;
+}
+
+/* Restore lime-green numbers */
+
+.mti-home .mh-stats strong {
+  color: #D4FC32;
+  font-size: clamp(26px, 2.2vw, 34px);
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+/* White achievement labels */
+
+.mti-home .mh-stats p {
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Subtle vertical dividers */
+
+.mti-home .mh-stats p + p {
+  border-left: 1px solid rgba(255,255,255,0.22);
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 680px) {
+
+  .mti-home .mh-stats {
+    padding: 22px 4%;
+    row-gap: 22px;
+  }
+
+  .mti-home .mh-stats p:nth-child(3) {
+    border-left: none;
+  }
+
+  .mti-home .mh-stats strong {
+    font-size: 26px;
+  }
+
+  .mti-home .mh-stats p {
+    font-size: 14px;
+  }
+
+}
+
+/* Cover white gap below navigation */
+
+.mti-home .mh-hero {
+  position: relative;
+}
+
+.mti-home .mh-hero::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: 100%;
+  height: 24px;
+  background-color: #062622;
+  pointer-events: none;
+}
+
+/* =========================================
+   HOMEPAGE PROFILE PHOTO REFINEMENT
+   ========================================= */
+
+/* Default profile */
+.mti-home .mh-profile {
+  grid-template-columns: 165px 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.mti-home .mh-profile img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 24%;
+  border-radius: 8px;
+}
+
+/* Expanded profile */
+.mti-home .mh-profile:has(.mh-full[open]) {
+  grid-template-columns: min(34%, 380px) 1fr;
+  gap: 40px;
+  align-items: stretch;
+}
+
+.mti-home .mh-profile:has(.mh-full[open]) img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 10px;
+}
+
+/* Mobile devices */
+@media (max-width: 680px) {
+
+  .mti-home .mh-profile img {
+    width: 110px;
+    height: auto;
+  }
+
+  .mti-home .mh-profile:has(.mh-full[open]) img {
+    display: block;
+    float: none;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    margin: 0 auto 24px;
+  }
+
+}
+/* =========================================
+   COMPACT ABOUT PAGE BANNER
+   ========================================= */
+
+@media (min-width: 801px) {
+
+  .bio .bio-head {
+    grid-template-columns: 62% 33%;
+    gap: 5%;
+    padding-block: 20px;
+    align-items: center;
+  }
+
+  /* Smaller globe */
+
+  .bio .bio-head img {
+    width: 100%;
+    max-width: 270px;
+    height: auto;
+    justify-self: center;
+  }
+
+  /* About Me label */
+
+  .bio .bio-head .bio-label {
+    font-size: 13px;
+    letter-spacing: 2.5px;
+    margin-bottom: 14px;
+  }
+
+  .bio .bio-label::after {
+    width: 50px;
+    height: 4px;
+    margin-top: 10px;
+  }
+
+  /* Name */
+
+  .bio .bio-head h1 {
+    font-size: clamp(26px, 2.3vw, 32px);
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  /* Professional designation */
+
+  .bio .bio-head .bio-role {
+    font-size: 17px;
+    line-height: 1.4;
+    margin-top: 8px;
+  }
+
+  /* Introduction */
+
+  .bio .bio-head p:not(.bio-label):not(.bio-role) {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 12px;
+    max-width: 680px;
+  }
+
+  /* Compact buttons */
+
+  .bio .bio-actions {
+    margin-top: 20px;
+    gap: 16px;
+  }
+
+  .bio .bio-actions a {
+    font-size: 14px;
+    padding: 9px 20px;
+    border-radius: 5px;
+  }
+
+}
+
+/* MTI compact layout v1 */
+:root body .mti-home section.mh-hero { padding-block: clamp(26px, 2.25vw, 36px) !important; min-height: 0 !important; }
+:root body .mti-home section.mh-hero .mh-actions { margin-top: 16px; }
+:root body .mti-home section.mh-stats { padding-block: 14px !important; min-height: 0 !important; height: auto !important; align-items: center; }
+:root body .mti-home section.mh-stats p { margin: 0 !important; padding-block: 0 !important; font-size: 14px !important; line-height: 1.4 !important; color: white; }
+:root body .mti-home section.mh-stats p strong { display: block; margin: 0 0 3px !important; font-size: 26px !important; line-height: 1.2 !important; color: #d4fc32 !important; }
+@media (max-width: 680px) {
+  :root body .mti-home section.mh-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; }
+  :root body .mti-home section.mh-stats p strong { font-size: 23px !important; }
+}

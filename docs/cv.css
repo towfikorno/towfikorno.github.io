@@ -1,0 +1,69 @@
+#mti-cv {
+  --pine: #062622;
+  --lime: #d4fc32;
+  width: min(1120px, 89%);
+  margin: clamp(24px, 4vw, 52px) auto;
+  font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+  color: #304542;
+}
+#mti-cv [hidden] {display:none!important}
+#mti-cv :is(h1,h2) {color:var(--pine);font-weight:800;line-height:1.2;border:none;margin:0;padding:0}
+#mti-cv h1 {font-size:clamp(28px,3vw,36px)}
+#mti-cv h1::after {display:block;content:"";width:64px;height:4px;background:var(--lime);margin:12px 0 30px}
+#mti-cv h2 {font-size:clamp(23px,2.4vw,30px)}
+#mti-cv .cv-layout {display:grid;grid-template-columns: minmax(0, 42fr) minmax(0,58fr);gap:5%;align-items:center}
+#mti-cv .cv-role {font-weight:700;color:#347a35;font-size:17px;margin:9px 0 18px}
+#mti-cv a {color:var(--pine);font-weight:600;text-underline-offset:4px}
+#mti-cv .cv-button {display:inline-flex;align-items:center;gap:10px;padding:11px 20px;font-weight:700;background:var(--lime);border-radius:6px;text-decoration:none;margin-top:8px}
+#mti-cv .cv-button:hover {background:#e5ff82}
+#mti-cv nav {display:flex;flex-wrap:wrap;gap:12px 22px;padding-top:18px;border-top:1px solid #d5dedb;margin-top:24px;font-size:14px}
+#mti-cv nav a {text-decoration:none}
+#mti-cv nav a:hover {text-decoration:underline}
+#mti-cv i {margin-right:4px}
+#mti-cv #cv-fallback {background:#f1f7f4;padding:32px;border-radius:10px}
+#mti-cv #cv-fallback h2 {font-size:21px;margin-bottom:12px}
+#mti-cv #cv-viewer {background:#e6efe9;padding:8px;border-radius:10px;display:flex;flex-direction:column;height:clamp(460px,64vh,690px)}
+#mti-cv .cv-bar {display:flex;align-items:center;gap:14px;background:var(--pine);color:white;padding:10px 14px;font-size:14px;border-radius:5px 5px 0 0;flex-wrap:wrap}
+#mti-cv .cv-bar span {margin-right:auto}
+#mti-cv .cv-bar a,#mti-cv button {color:white}
+#mti-cv button {background:none;border:1px solid #98b3aa;border-radius:4px;padding:3px 8px;cursor:pointer}
+#mti-cv iframe {border:none;width:100%;flex:1;background:white}
+#mti-cv #cv-viewer:fullscreen {height:100%;width:100%}
+#mti-cv :focus-visible {outline:3px solid #459c70;outline-offset:3px}
+@media(max-width:800px){
+  #mti-cv .cv-layout {grid-template-columns:100%;gap:28px}
+  #mti-cv #cv-fallback {padding:22px}
+  #mti-cv .cv-bar {gap:8px;font-size:13px}
+}
+/* CV page heading */
+#quarto-document-content:has(#mti-cv) #title-block-header {
+  width: min(1120px, 89%);
+  margin: 35px auto 0;
+  padding: 0;
+}
+
+#quarto-document-content:has(#mti-cv) #title-block-header h1 {
+  font-size: clamp(26px, 2.5vw, 32px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #062622;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+/* Lime-green underline */
+#quarto-document-content:has(#mti-cv) #title-block-header h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #D4FC32;
+  margin-top: 12px;
+  border-radius: 3px;
+}
+
+/* Reduce unnecessary vertical spacing */
+#mti-cv {
+  margin-top: 28px;
+}

@@ -1,0 +1,107 @@
+/* MTI shared type scale. Keep individual page stylesheets in place. */
+:root {
+  --mt-font: "Segoe UI", Arial, sans-serif;
+  --mt-title: clamp(26px, 2.5vw, 32px);
+  --mt-section: clamp(22px, 2vw, 26px);
+  --mt-sub: clamp(18px, 1.5vw, 20px);
+  --mt-copy: 16px;
+  --mt-width: min(89%, 1120px);
+}
+body #quarto-header .navbar,
+body main, body main :is(h1,h2,h3,h4,p,li,summary,button,input),
+body #mti-footer { font-family: var(--mt-font) !important; }
+body #quarto-header .navbar .nav-link { font-size: 16px; }
+@media (min-width: 992px) {
+  body #quarto-header .navbar { padding-block: 6px !important; }
+  body #quarto-header .navbar-brand { padding-block: 3px; }
+}
+
+/* Page titles, including headings relocated by Quarto */
+body main h1, body #title-block-header h1.title {
+  font-size: var(--mt-title) !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -.025em !important;
+  text-wrap: balance;
+}
+body main :is(h2,h3,h4) {
+  font-weight: 750 !important;
+  line-height: 1.25 !important;
+  letter-spacing: -.015em !important;
+}
+body main h2:not(.rs-meta h2),
+body main .portfolio-p01 h3,
+body main .mti-study .rs-grid h3 {
+  font-size: var(--mt-section) !important;
+}
+body main h3, body main .bio summary strong,
+body main #cv-fallback h2, body main .mti-insights article:not(:has(strong)) h2 {
+  font-size: var(--mt-sub) !important;
+}
+body main h4, body main .bio-columns h3,
+body main :is(.cv-role,.bio-role,.about-highlight) {
+  font-size: 17px !important;
+  line-height: 1.45 !important;
+}
+body main p:not(.mh-label,.mh-credit,.bio-label,.bio-role,.cv-role,.about-highlight,.p01-note,.p01-place,.rs-place,.mh-tagline,.mh-intro,.mh-stats p,.contact-location p,#title-block-header p,.essay-links p),
+body main :is(.bio,.mti-study,.portfolio-p01,section) li:not(.nav-item) {
+  font-size: var(--mt-copy) !important;
+  line-height: 1.6 !important;
+}
+body main :is(.bio-label,.mh-label,.rs-meta h2,.p01-meta span:first-child,.mti-insights article strong) {
+  font-size: 13px !important;
+  letter-spacing: 1.5px !important;
+}
+body main :is(.bio-date,.p01-place,.rs-place,.p01-note,.mti-insights article small,.contact-location p) {
+  font-size: 14px !important;
+}
+body main :is(.mh-button,.bio-actions a,.p01-button,.rs-link,.cv-button,.contact-send,.mh-actions a) {
+  font-size: 15px !important;
+  line-height: 1.4 !important;
+  padding: 8px 16px !important;
+  min-height: 40px;
+  box-sizing: border-box;
+}
+body main .mh-actions a:not(.mh-button) { padding-inline: 0 !important; }
+
+/* Shared margins and title rules; leave the About banner and full-width bands intact. */
+body main :is(.rs-wrap,.p01-wrap,.bio-wrap,.mh-wrap:not(.mh-stats),.mti-insights,#mti-cv,#mti-contact),
+body main:has(.mti-insights,#mti-cv,#mti-contact) #title-block-header {
+  width: var(--mt-width) !important;
+  margin-inline: auto !important;
+}
+body main:has(.mti-insights,#mti-cv,#mti-contact) #title-block-header {
+  margin-top: 24px !important;
+  padding: 0;
+}
+body main:has(.mti-insights,#mti-cv,#mti-contact) #title-block-header h1::after,
+body main :is(.mti-study,.portfolio-p01,.mti-insights,#mti-contact,#mti-cv) h1::after {
+  content: "";
+  display: block;
+  width: 60px !important;
+  height: 4px !important;
+  margin: 12px 0 0 !important;
+  background: #d4fc32;
+  border-radius: 3px;
+}
+
+/* Compact homepage. No fixed heights or clipping. */
+body main .mti-home .mh-hero h1 {
+  font-size: clamp(32px,3.3vw,46px) !important;
+  line-height: 1.18 !important;
+}
+body main .mti-home .mh-hero {
+  padding-block: clamp(28px,2.4vw,36px) !important;
+  min-height: 0 !important;
+}
+body main .mti-home .mh-hero .mh-actions { margin-top: 16px; }
+body main .mti-home .mh-stats {
+  padding-block: 18px !important;
+  min-height: 0 !important;
+}
+body main .mti-home .mh-stats strong { color: #d4fc32 !important; }
+@media (max-width: 680px) {
+  body main .mti-home .mh-stats { padding-block: 15px !important; }
+  body main .mti-home .mh-stats p { font-size: 14px; }
+  body main :is(.mh-button,.bio-actions a,.p01-button,.rs-link,.cv-button,.contact-send) { min-height: 44px; }
+}

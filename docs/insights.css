@@ -1,0 +1,229 @@
+.mti-insights {
+  --ink: #062622;
+  --lime: #d4fc32;
+  width: min(1160px, 90%);
+  margin: clamp(24px, 4vw, 52px) auto;
+  color: #31423f;
+  font: 16px/1.6 "Segoe UI", Arial, sans-serif;
+}
+.mti-insights [hidden] { display: none !important; }
+.mti-insights h1, .mti-insights h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font-weight: 800;
+  line-height: 1.18;
+}
+.mti-insights h1 { font-size: clamp(30px, 3vw, 40px); }
+.mti-insights h1::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  background: var(--lime);
+  margin: 13px 0 10px;
+}
+.mti-insights p { margin: 0 0 18px; }
+.mti-insights .essay-tools, .mti-insights .topics {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.mti-insights .essay-tools {
+  justify-content: space-between;
+  padding: 6px 0 20px;
+  border-bottom: 1px solid #d5dedb;
+}
+.mti-insights :is(button,input) {
+  font: 14px/1.4 "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: white;
+  padding: 8px 14px;
+  border: 1px solid #9aaba7;
+  border-radius: 6px;
+  max-width: 100%;
+}
+.mti-insights button { cursor: pointer; }
+.mti-insights button:hover { background: #edf6ef; }
+.mti-insights button[aria-pressed=true] { background: var(--ink); color: white; }
+.mti-insights input {
+  width: 244px;
+  padding-left: 38px;
+  background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%2331423f' stroke-width='2' fill='none'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15L22 22'/%3E%3C/svg%3E") 12px center/17px no-repeat;
+}
+.mti-insights :focus-visible { outline: 3px solid #347a35; outline-offset: 3px; }
+.mti-insights article {
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  gap: clamp(22px, 3vw, 44px);
+  align-items: center;
+  margin-top: 30px;
+}
+.mti-insights article:has(strong) { grid-template-columns: 51% 1fr; }
+.mti-insights article.text-only { grid-template-columns: 1fr; }
+.mti-insights article + article { border-top: 1px solid #d5dedb; padding-top: 26px; }
+.mti-insights article img { display: block; width: 100%; aspect-ratio: 2; object-fit: cover; border-radius: 9px; }
+.mti-insights article strong {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2.4px;
+  font-size: 12px;
+  color: var(--ink);
+  margin-bottom: 15px;
+}
+.mti-insights article strong::after { content: ""; width: 42px; height: 4px; background: var(--lime); }
+.mti-insights h2 { font-size: 22px; }
+.mti-insights strong + h2 { font-size: clamp(23px, 2.2vw, 30px); }
+.mti-insights article a { color: var(--ink); font-weight: 700; text-underline-offset: 5px; }
+.mti-insights h2 a { text-decoration: none; font-weight: inherit; }
+.mti-insights article a:hover { color: #286536; text-decoration: underline; }
+.mti-insights small { display: block; margin: 12px 0; color: #52635f; font-size: 14px; }
+.mti-insights .essay-message:not(:empty) { margin-top: 22px; }
+@media (max-width: 760px) {
+  .mti-insights article, .mti-insights article:has(strong) { grid-template-columns: 1fr; }
+  .mti-insights input { width: 100%; }
+  .mti-insights button { padding: 8px 10px; }
+}
+/* =========================================
+   COMPACT INSIGHTS PAGE
+   ========================================= */
+
+/* Correct Quarto heading alignment */
+
+#quarto-document-content:has(.mti-insights) #title-block-header {
+  width: min(1160px, 90%);
+  margin: 28px auto 0;
+  padding: 0;
+}
+
+#quarto-document-content:has(.mti-insights) #title-block-header h1 {
+  font-size: clamp(26px, 2.5vw, 32px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #062622;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+/* Lime-green underline */
+
+#quarto-document-content:has(.mti-insights) #title-block-header h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #D4FC32;
+  margin-top: 12px;
+  border-radius: 3px;
+}
+
+/* Main container */
+
+.mti-insights {
+  margin: 16px auto 35px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+/* Introduction */
+
+.mti-insights header p {
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+/* Category filters and search */
+
+.mti-insights .essay-tools {
+  padding: 4px 0 15px;
+  gap: 10px;
+}
+
+.mti-insights .topics {
+  gap: 8px;
+}
+
+.mti-insights button {
+  font-size: 13px;
+  padding: 7px 13px;
+}
+
+.mti-insights input {
+  font-size: 13px;
+  padding-block: 7px;
+  width: 220px;
+}
+
+/* Featured article */
+
+@media (min-width: 761px) {
+
+  .mti-insights article:has(strong) {
+    grid-template-columns: 40% 1fr;
+    gap: 32px;
+    align-items: center;
+    margin-top: 22px;
+  }
+
+  .mti-insights article:has(strong) img {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+}
+
+/* Featured article typography */
+
+.mti-insights article strong {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.mti-insights strong + h2 {
+  font-size: clamp(21px, 1.8vw, 24px);
+  line-height: 1.25;
+}
+
+.mti-insights article small {
+  font-size: 13px;
+  margin: 9px 0;
+}
+
+.mti-insights article p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  max-width: 65ch;
+}
+
+.mti-insights article div > a {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 760px) {
+
+  .mti-insights input {
+    width: 100%;
+  }
+
+  .mti-insights article {
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .mti-insights button {
+    padding: 7px 10px;
+  }
+
+}
