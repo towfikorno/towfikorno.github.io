@@ -17,8 +17,6 @@ website:
         text: Home
       - href: about.qmd
         text: About
-      - href: experience.qmd
-        text: Experience
       - href: research.qmd
         text: Research
       - href: projects.qmd

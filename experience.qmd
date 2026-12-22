@@ -1,5 +1,16 @@
 ---
-title: "Experience"
+pagetitle: "Professional Experience"
 toc: false
+search: false
 ---
 
+```{=html}
+<script>
+(() => {
+  const section = ['#gwi','#giz','#rsc','#accord','#dri'].includes(location.hash)
+    ? location.hash : '#timeline';
+  location.replace('about.html' + section);
+})();
+</script>
+<p><a href="about.html#timeline">View professional experience on the About page →</a></p>
+```

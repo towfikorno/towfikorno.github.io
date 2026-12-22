@@ -1,0 +1,169 @@
+/* About page only */
+.bio {
+  --pine: #062622;
+  --lime: #d4fc32;
+  --leaf: #246235;
+  --line: #cbdcd4;
+  color: var(--pine);
+  background: white;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.bio *, .bio *::before, .bio *::after { box-sizing: border-box; }
+.bio [hidden] { display: none !important; }
+.bio-wrap { width: 88%; max-width: 1160px; margin: auto; padding: clamp(42px,5vw,82px) 0; }
+.bio :is(h1,h2,h3,p) { margin: 0; padding: 0; border: 0; }
+.bio :is(h1,h2,h3) { line-height: 1.18; font-weight: 800; color: inherit; }
+.bio h2 { font-size: clamp(24px,2.2vw,30px); }
+.bio h2::after, .bio-label::after {
+  content: ""; display: block; width: 64px; height: 5px;
+  margin-top: 16px; background: var(--lime); border-radius: 4px;
+}
+.bio p { max-width: 70ch; margin-top: 1em; }
+.bio a { color: var(--leaf); font-weight: 650; text-underline-offset: 4px; }
+.bio :focus-visible { outline: 3px solid #148c79; outline-offset: 3px; }
+.bio-intro :focus-visible { outline-color: white; }
+
+/* Introduction */
+.bio-intro { color: white; background: linear-gradient(110deg,#031c19,#08352e); }
+.bio-head { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: 5%; padding-block: 34px; }
+.bio-head img { width: 100%; max-width: 385px; height: auto; justify-self: center; }
+.bio-head .bio-label { margin: 0 0 20px; font-size: .9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; }
+.bio h1 { font-size: clamp(30px,3vw,40px); letter-spacing: -.04em; }
+.bio-head .bio-role { color: var(--lime); font-size: clamp(1rem,1.3vw,1.4rem); font-weight: 700; margin-top: 10px; }
+.bio-actions, .bio-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; }
+.bio-actions { margin-top: 30px; }
+.bio-actions a, .bio .bio-more {
+  display: inline-block; padding: 11px 24px; border: 2px solid currentColor;
+  color: inherit; border-radius: 6px; text-decoration: none;
+}
+.bio-actions a:first-child, .bio-actions a:hover { background: var(--lime); border-color: var(--lime); color: var(--pine); }
+.bio-actions a:first-child:hover { background: white; border-color: white; }
+.bio .bio-more:hover { background: var(--pine); color: white; border-color: var(--pine); }
+
+body:has(.bio) #quarto-content, body:has(.bio) main.content {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+.bio { font-size: 16px; }
+.bio #timeline, .bio details { scroll-margin-top: 110px; }
+.bio #timeline h2 { margin-bottom: 24px; }
+.bio details { border-bottom: 1px solid var(--line); margin: 0; }
+.bio summary {
+  display: grid; grid-template-columns: minmax(0,1fr) auto 22px;
+  align-items: start; gap: 16px; padding: 18px 14px;
+  color: var(--pine); cursor: pointer; list-style: none;
+  line-height: 1.4; font-weight: 650;
+}
+.bio summary::-webkit-details-marker { display:none; }
+.bio summary::after { content: "+"; color: var(--leaf); font: 22px/1 Arial; grid-row: 1; grid-column: -2; }
+.bio details[open] > summary::after { content: "−"; }
+.bio summary strong { font-size: 20px; font-weight: 750; }
+.bio summary:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+.bio summary small { display: block; color: var(--leaf); font-size: 16px; margin-top: 4px; }
+.bio-date { font-size: 14px; font-weight: 500; margin-top: 4px; }
+.bio #timeline details[open] { background: linear-gradient(110deg,#edf7ef,#f8fbf9); }
+.bio-copy { padding: 0 20px 22px; max-width: 90ch; }
+.bio-copy p:first-child { margin: 0; }
+.bio-copy a { display: inline-block; margin-top: 12px; }
+.bio ul { margin: 16px 0; padding-left: 20px; }
+.bio li { margin-bottom: 10px; }
+.bio li::marker, .bio .career-highlight strong { color: var(--leaf); }
+.bio .career-highlight { border-left: 3px solid #679768; padding-left: 14px; }
+.bio .career-highlight strong { display: block; }
+.bio-band { background: #f2f8f5; }
+.bio-columns { display: grid; grid-template-columns: 1fr 1fr; }
+.bio-columns > div:first-child { padding-right: 8%; }
+.bio-columns > div + div { border-left: 1px solid var(--line); padding-left: 8%; }
+.bio-columns h2 { margin-bottom: 24px; }
+.bio-columns h3 { font-size: 16px; color: var(--leaf); margin: 20px 0 5px; }
+.bio-columns h3 + p { margin: 0; }
+.bio-band details { border-top: 1px solid var(--line); margin-top: 26px; }
+.bio-band summary { padding: 14px 0; grid-template-columns: 1fr 22px; }
+.bio-wrap.bio-bar > div { flex: 1 1 460px; }
+.bio-bar { justify-content: space-between; }
+@media (max-width: 800px) {
+  .bio-head, .bio-columns { grid-template-columns: 1fr; gap: 28px; }
+  .bio-head img { max-width: 280px; }
+  .bio-columns > div:first-child { padding: 0; }
+  .bio-columns > div + div { border: 0; padding: 0; }
+  .bio summary { grid-template-columns: 1fr 20px; gap: 4px; padding: 16px 8px; }
+  .bio-date { grid-column: 1; }
+  .bio-copy { padding: 0 10px 20px; }
+  .bio-actions { gap: 12px; }
+  .bio-actions a { padding: 10px 15px; }
+}
+
+/* =========================================
+   ABOUT PAGE VISUAL REFINEMENTS
+   ========================================= */
+
+/* Remove unnecessary spacing */
+
+body:has(.bio) #quarto-content,
+body:has(.bio) main.content,
+body:has(.bio) main,
+.bio,
+.bio-intro {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+/* Improve introduction proportions */
+
+@media (min-width: 1100px) {
+
+  .bio-head {
+    grid-template-columns: 60fr 40fr;
+    gap: 30px;
+  }
+
+  .bio-head .bio-role {
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: none;
+  }
+
+}
+
+/* Improve experience description width */
+
+.bio .bio-copy {
+  max-width: 95%;
+}
+
+.bio .bio-copy p {
+  max-width: 100%;
+}
+
+/* Reduce excessive section spacing */
+
+.bio #timeline {
+  padding-top: 55px;
+  padding-bottom: 60px;
+}
+
+/* Improve readability */
+
+.bio .bio-copy p,
+.bio .bio-copy li {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+
+  .bio-head .bio-role {
+    font-size: 16px;
+  }
+
+  .bio .bio-copy {
+    max-width: 100%;
+  }
+
+  .bio #timeline {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+}

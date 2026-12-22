@@ -1,5 +1,118 @@
 ---
-title: "About"
+pagetitle: "About Me | Md. Towfikul Islam"
+page-layout: custom
+toc: false
+css: about.css
+resources:
+  - assets/images/gwi-globe-final.webp
 ---
 
-About this site
+```{=html}
+<div class="bio">
+<section class="bio-intro">
+  <div class="bio-wrap bio-head">
+    <div>
+      <p class="bio-label">About Me</p>
+      <h1>Md. Towfikul Islam</h1>
+      <p class="bio-role">Geographer | International Development &amp; Sustainability Professional</p>
+      <p>My work in Bangladesh focused on industrial sustainability and workplace safety. In Germany, I study climate change management and geospatial analysis.</p>
+      <div class="bio-actions">
+        <a href="cv.html">View CV →</a>
+        <a href="mailto:towfikul.islam101@gmail.com">Get in Touch</a>
+      </div>
+    </div>
+    <img src="assets/images/gwi-globe-final.webp" width="1600" height="1600" alt="Globe connecting Munich, Germany and Dhaka, Bangladesh">
+  </div>
+</section>
+
+<section id="timeline" class="bio-wrap">
+  <h2>Professional Experience</h2>
+  <details id="gwi">
+    <summary><span><strong>Geospatial Works International</strong><small>Managing Partner – Strategy &amp; International Development</small></span><span class="bio-date">Current affiliation</span></summary>
+    <div class="bio-copy"><p>My role at Geospatial Works focuses on strategy and international development. I bring experience working with public institutions, industry and development partners in Bangladesh.</p>
+      <a href="https://geospatialworks.com.bd/" target="_blank" rel="noopener noreferrer">Visit Geospatial Works ↗</a></div>
+  </details>
+  <details id="giz" open>
+    <summary><span><strong>GIZ Bangladesh</strong><small>Advisor – Economic Cooperation &amp; Private Sector Development</small></span><span class="bio-date"><span><time datetime="2023-06">Jun 2023</time> – <time datetime="2026-10">Oct 2026</time></span></span></summary>
+    <div class="bio-copy"><p>I led implementation of a national technical cooperation project covering more than 2,000 institutions. As GIZ’s project focal point for the Government of Bangladesh, I coordinated work with four ministries and five regulatory agencies.</p>
+      <ul class="career-work career-detail">
+        <li><strong>Environmental inspections.</strong> I supported the RMG Sustainability Council (RSC) in developing its environmental inspection function. I also developed and handed over a digital inspection system to the Council.</li>
+        <li><strong>Environmental policy and trade.</strong> I led an initiative to develop practical guidance for the Government of Bangladesh on the European Green Deal and EU environmental requirements, with a focus on what exporters would need to do to comply.</li>
+        <li><strong>Institutional development.</strong> I worked with the RSC on organisational reform, business planning and financial modelling to help the Council sustain its inspection services over time.</li>
+      </ul>
+      <p class="career-highlight"><strong>Portfolio management</strong> I managed more than €1 million across sustainability, governance reform, institutional development and digital transformation. I supervised teams of 3 to 20 national and international experts.</p></div>
+  </details>
+  <details id="rsc">
+    <summary><span><strong>RMG Sustainability Council</strong><small>OSH Training Program Specialist</small></span><span class="bio-date"><span><time datetime="2020-06">Jun 2020</time> – <time datetime="2023-06">Jun 2023</time></span></span></summary>
+    <div class="bio-copy"><p>At the RSC, I coordinated safety training and awareness programmes across more than 120 garment factories. I supervised facilitators and training assistants and worked with worker representatives and managers to resolve safety concerns.</p>
+      <ul class="career-work career-detail">
+        <li><strong>Chemical safety and environmental management.</strong> I assessed risks in chemical stores, dyeing units and effluent treatment plants. I advised managers on storage and handling practices, documented the changes needed and monitored corrective actions with factory safety committees.</li>
+        <li><strong>Worker representation.</strong> As the department’s labour liaison, I brought workers, unions, factory managers and international brands together to address disputes and workplace grievances.</li>
+        <li><strong>Programme oversight.</strong> I assessed how well safety and grievance committees functioned and used factory visits, safety surveys and follow-up records to report unresolved concerns to programme managers.</li>
+      </ul>
+      <p class="career-highlight"><strong>Social dialogue</strong> I facilitated more than 150 sessions on labour relations and dispute resolution.</p></div>
+  </details>
+  <details id="accord">
+    <summary><span><strong>Bangladesh Accord Foundation</strong><small>Occupational Safety and Health Trainer</small></span><span class="bio-date"><span><time datetime="2016-10">Oct 2016</time> – <time datetime="2020-05">May 2020</time></span></span></summary>
+    <div class="bio-copy"><p>Under the Accord on Fire and Building Safety in Bangladesh, I trained workers and managers at more than 70 factories. My work connected the concerns workers raised on the production floor with the engineers and managers responsible for addressing them.</p>
+      <ul class="career-work career-detail">
+        <li><strong>Environmental risks in textile processing.</strong> I worked with safety committees to examine how factories stored and handled chemicals during dyeing and finishing. I recommended changes to handling procedures and housekeeping to reduce risks to workers and the environment.</li>
+        <li><strong>Corrective action.</strong> I followed up with Accord engineers, remediation case handlers and factory managers on chemical hazards identified during inspections.</li>
+        <li><strong>Worker rights.</strong> I trained safety committee members on fire safety, freedom of association and how to raise complaints through the Accord’s safety mechanisms.</li>
+      </ul>
+      <p class="career-highlight"><strong>Brand and union coordination</strong> I coordinated with 2–10 international brands per factory, alongside trade unions and national federations.</p></div>
+  </details>
+  <details id="dri">
+    <summary><span><strong>Development Research Initiative (dRi)</strong><small>Research Assistant</small></span><span class="bio-date"><span><time datetime="2015-05">May 2015</time> – <time datetime="2016-09">Sep 2016</time></span></span></summary>
+    <div class="bio-copy"><p>I supported socio-economic studies in Bangladesh from fieldwork through policy reporting. I conducted surveys, interviewed key informants and facilitated focus group discussions.</p>
+      <p class="career-research">I analysed survey data in SPSS and Excel and wrote policy briefs and analytical reports for development projects.</p></div>
+  </details>
+</section>
+
+<section class="bio-band">
+  <div class="bio-wrap bio-columns">
+    <div>
+      <h2>Academic Background</h2>
+      <p><strong>MSc Climate Change Management</strong><br>Hochschule Weihenstephan-Triesdorf, Germany · In progress</p>
+      <p><strong>MSc Geography and Environment</strong><br>Jahangirnagar University, Bangladesh</p>
+      <p><strong>BSc Geography and Environment</strong><br>Jahangirnagar University, Bangladesh</p>
+      <details>
+        <summary>Certifications &amp; Training</summary>
+        <h3>Occupational safety and health</h3>
+        <p>NEBOSH International General Certificate in Occupational Health and Safety (2021)</p>
+              <h3>Sustainability and resource efficiency</h3>
+        <ul><li>Energy Efficiency, GIZ (2025)</li><li>Human Rights and Environmental Due Diligence, GIZ (2024)</li><li>GRI Sustainability Reporting (2023)</li></ul>
+              <h3>Economic development and project management</h3>
+        <ul><li>Economic Policy and Inclusive Prosperity, AIZ (2026)</li><li>Digital Transformation for Sustainable Economic Development, AIZ (2025)</li><li>ITCILO Academy (2025)</li><li>Effective Project Management (2025)</li></ul>
+      </details>
+    </div>
+    <div>
+      <h2>Skills &amp; Tools</h2>
+      <h3>Professional Expertise</h3>
+      <p>Environmental Sustainability · International Development Cooperation · Environment, Health &amp; Safety (EHS) · Occupational Safety &amp; Health (OSH) · Resource Efficiency &amp; Cleaner Production · Private Sector Development · Project &amp; Programme Management · Institutional Capacity Development · Stakeholder Engagement &amp; Coordination</p>
+      <h3>Geospatial &amp; Analytical Tools · Basic</h3>
+      <p>QGIS · ArcGIS · SPSS</p>
+      <h3>Digital &amp; Management Tools</h3>
+      <p>Microsoft Office · SharePoint · Teams · SAP/ERP</p>
+      <h3>Currently Developing</h3>
+      <p>Remote Sensing · Spatial Analytics · R · Python · SQL · Git/GitHub</p>
+    </div>
+  </div>
+</section>
+<section class="bio-wrap bio-bar">
+  <div>
+    <h2>Research Direction</h2>
+    <p>I’m investigating which roads in Freising lie within mapped flood zones.</p>
+  </div>
+  <a class="bio-more" href="research.html">Explore Research →</a>
+</section>
+</div>
+<script>
+function showCareerEntry() {
+  const entry = document.getElementById(location.hash.slice(1));
+  if (entry && entry.matches('.bio #timeline details')) entry.open = true;
+}
+showCareerEntry();
+window.addEventListener('hashchange', showCareerEntry);
+</script>
+```
