@@ -1,0 +1,59 @@
+/* Experience only. The site provides the navigation and footer. */
+.career-page {
+  --ink: #062622;
+  --leaf: #286536;
+  --rule: #d3dfda;
+  box-sizing: border-box;
+  width: min(88%, 1100px);
+  margin: 0 auto;
+  padding: clamp(36px, 5vw, 72px) 0;
+  color: #233d37;
+  font: 400 16px/1.6 "Segoe UI", Arial, sans-serif;
+  overflow-wrap: anywhere;
+}
+.career-page :is(h1,h2,p,ul) { margin: 0; padding: 0; border: 0; }
+.career-page :is(h1,h2) { color: var(--ink); font-weight: 750; line-height: 1.2; }
+.career-page h1 { font-size: clamp(30px, 3vw, 40px); letter-spacing: -1px; }
+.career-page h1::after {
+  content: ""; display: block; width: 56px; height: 4px;
+  background: #d4fc32; border-radius: 2px; margin-top: 16px;
+}
+.career-page h2 { font-size: clamp(21px, 2vw, 24px); }
+.career-page a { color: var(--leaf); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.career-page a:hover { color: var(--ink); }
+.career-page a:focus-visible { outline: 3px solid var(--leaf); outline-offset: 5px; }
+.career-intro { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 20px; padding-bottom: 32px; }
+.career-intro p { grid-column: 1/-1; max-width: 82ch; font-size: 17px; }
+.career-page .career-cv {
+  color: var(--ink); border: 1.5px solid var(--ink); border-radius: 5px;
+  padding: 9px 20px; text-decoration: none; font-size: 15px;
+}
+.career-page .career-cv:hover { color: white; background: var(--ink); }
+.career-row {
+  display: grid; grid-template-columns: 23% minmax(0,1fr);
+  column-gap: 4%; padding: 32px 0; border-top: 1px solid var(--rule);
+  scroll-margin-top: 104px;
+}
+.career-meta { display: flex; flex-direction: column; gap: 3px; color: #50665f; font-size: 14px; padding-top: 3px; }
+.career-meta span { font-weight: 600; color: var(--ink); }
+.career-page .career-role { color: var(--leaf); font-size: 17px; font-weight: 600; margin: 5px 0 12px; }
+.career-page .career-work { padding-left: 19px; }
+.career-work li::marker { color: var(--leaf); }
+.career-work li + li { margin-top: 7px; }
+.career-page .career-highlight { margin-top: 16px; background: #eff7f0; padding: 12px 16px; font-size: 15px; }
+.career-highlight strong { color: var(--leaf); margin-right: 7px; }
+.career-next { display: flex; justify-content: space-between; align-items: center; gap: 20px; border-top: 1px solid var(--rule); padding-top: 28px; }
+.career-next p { max-width: 65ch; }
+.career-next a { flex-shrink: 0; }
+@media (max-width: 760px) {
+  .career-row { grid-template-columns: 1fr; gap: 10px; padding: 24px 0; }
+  .career-meta { flex-direction: row; flex-wrap: wrap; column-gap: 14px; }
+  .career-next { flex-direction: column; align-items: start; gap: 10px; }
+  .career-intro p { font-size: 16px; }
+}
+@media (max-width: 560px) {
+  .career-intro { grid-template-columns: 1fr; gap: 16px; }
+  .career-page .career-cv { grid-row: 3; justify-self: start; }
+}
+.career-page .career-detail { margin-top: 16px; }
+.career-page .career-research { margin-top: 12px; }

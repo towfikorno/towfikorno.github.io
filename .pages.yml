@@ -1,0 +1,924 @@
+media:
+- name: images
+  label: Website photos
+  input: assets/images
+  output: /assets/images
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+- name: cv
+  label: Public CV
+  input: assets/cv
+  output: /assets/cv
+  extensions:
+  - pdf
+content:
+- name: mediafiles
+  label: Photos and CV
+  type: file
+  path: content/mediafiles.json
+  fields:
+  - name: portrait
+    label: Profile photo
+    type: image
+    required: true
+    options:
+      media: images
+  - name: hero
+    label: Homepage background
+    type: image
+    required: true
+    options:
+      media: images
+  - name: bangladesh
+    label: Bangladesh illustration
+    type: image
+    required: true
+    options:
+      media: images
+  - name: germany
+    label: Germany illustration
+    type: image
+    required: true
+    options:
+      media: images
+  - name: flood
+    label: Featured project
+    type: image
+    required: true
+    options:
+      media: images
+  - name: map
+    label: Contact map
+    type: image
+    required: true
+    options:
+      media: images
+  - name: globe
+    label: Globe
+    type: image
+    required: true
+    options:
+      media: images
+  - name: share
+    label: Social preview
+    type: image
+    required: true
+    options:
+      media: images
+  - name: resume
+    label: Public CV
+    type: file
+    required: true
+    options:
+      media: cv
+- name: identity
+  label: Name and contact details
+  type: file
+  path: content/identity.json
+  fields:
+  - name: name
+    label: Full name
+    type: string
+    required: true
+  - name: role
+    label: Professional title
+    type: string
+    required: true
+  - name: location
+    label: Location
+    type: string
+    required: true
+  - name: email
+    label: Public email
+    type: string
+    required: true
+  - name: linkedin
+    label: LinkedIn URL
+    type: string
+    required: true
+  - name: github
+    label: GitHub profile URL
+    type: string
+    required: true
+- name: index
+  label: Home
+  type: file
+  path: content/index.json
+  fields:
+  - name: seo
+    label: Page and sharing description
+    type: text
+    required: true
+  - name: text1
+    label: Introduction • Sustainability · Climate Change · Geosp…
+    type: string
+    required: true
+  - name: text2
+    label: Homepage introduction
+    type: text
+    required: true
+  - name: text3
+    label: 10+ Years • 10+ Years
+    type: string
+    required: true
+  - name: text4
+    label: 10+ Years • Professional experience
+    type: string
+    required: true
+  - name: text5
+    label: 2,000+ • 2,000+
+    type: string
+    required: true
+  - name: text6
+    label: 2,000+ • Institutions in scope
+    type: string
+    required: true
+  - name: text7
+    label: 6,500+ • 6,500+
+    type: string
+    required: true
+  - name: text8
+    label: 6,500+ • Training participants
+    type: string
+    required: true
+  - name: text9
+    label: €1M+ • €1M+
+    type: string
+    required: true
+  - name: text10
+    label: €1M+ • Budget oversight
+    type: string
+    required: true
+  - name: text11
+    label: About Me • Heading
+    type: string
+    required: true
+  - name: text12
+    label: About Me • I worked with factories and public inst…
+    type: text
+    required: true
+  - name: text13
+    label: About Me • Read full profile →
+    type: string
+    required: true
+  - name: text14
+    label: About Me • Show less ↑
+    type: string
+    required: true
+  - name: text15
+    label: About Me • Connecting environmental sustainability…
+    type: text
+    required: true
+  - name: text16
+    label: About Me • My academic journey began at Jahangirna…
+    type: text
+    required: true
+  - name: text17
+    label: About Me • Over the past decade, I have worked acr…
+    type: text
+    required: true
+  - name: text18
+    label: About Me • My professional experience has involved…
+    type: text
+    required: true
+  - name: text19
+    label: About Me • Through my current master's studies in …
+    type: text
+    required: true
+  - name: text20
+    label: About Me • Current affiliation
+    type: string
+    required: true
+  - name: text21
+    label: Geospatial Works International • Heading
+    type: string
+    required: true
+  - name: text22
+    label: Geospatial Works International • Managing Partner – Strategy & Internati…
+    type: string
+    required: true
+  - name: alt23
+    label: Geospatial Works International • Image description
+    type: text
+    required: true
+  - name: text24
+    label: From Bangladesh to Germany • Heading
+    type: string
+    required: true
+  - name: alt25
+    label: From Bangladesh to Germany • Image description
+    type: text
+    required: true
+  - name: text26
+    label: Bangladesh • Heading
+    type: string
+    required: true
+  - name: text27
+    label: Bangladesh • Industrial sustainability and workplace…
+    type: string
+    required: true
+  - name: alt28
+    label: Bangladesh • Image description
+    type: text
+    required: true
+  - name: text29
+    label: Germany • Heading
+    type: string
+    required: true
+  - name: text30
+    label: Germany • Climate change and geospatial research.
+    type: string
+    required: true
+  - name: text31
+    label: Germany • AI-generated illustrations.
+    type: string
+    required: true
+  - name: text32
+    label: Featured Project • Heading
+    type: string
+    required: true
+  - name: alt33
+    label: Featured Project • Image description
+    type: text
+    required: true
+  - name: text34
+    label: Featured Project • AI-generated conceptual illustration
+    type: string
+    required: true
+  - name: text35
+    label: Featured Project • Independent study · Published on GitHub
+    type: string
+    required: true
+  - name: text36
+    label: Road and Railway Flood Exposure in Landkreis Freising • Heading
+    type: string
+    required: true
+  - name: text37
+    label: Road and Railway Flood Exposure in Landkreis Freising • I used QGIS and
+      R to measure road and r…
+    type: text
+    required: true
+  - name: text38
+    label: Research Interests • Heading
+    type: string
+    required: true
+  - name: text39
+    label: Research Interests • Climate adaptation · Infrastructure res…
+    type: text
+    required: true
+- name: about
+  label: About
+  type: file
+  path: content/about.json
+  fields:
+  - name: seo
+    label: Page and sharing description
+    type: text
+    required: true
+  - name: text1
+    label: About Me • Heading
+    type: string
+    required: true
+  - name: text2
+    label: About Me • For more than a decade, I worked with p…
+    type: text
+    required: true
+  - name: alt3
+    label: About Me • Image description
+    type: text
+    required: true
+  - name: text4
+    label: Professional Experience • Heading
+    type: string
+    required: true
+  - name: text5
+    label: Geospatial Works International • Geospatial Works International
+    type: string
+    required: true
+  - name: text6
+    label: Geospatial Works International • Managing Partner – Strategy & Internati…
+    type: string
+    required: true
+  - name: text7
+    label: Geospatial Works International • Current affiliation
+    type: string
+    required: true
+  - name: text8
+    label: Geospatial Works International • My role at Geospatial Works focuses on
+      …
+    type: text
+    required: true
+  - name: text9
+    label: GIZ Bangladesh • GIZ Bangladesh
+    type: string
+    required: true
+  - name: text10
+    label: GIZ Bangladesh • Advisor – Economic Cooperation & Privat…
+    type: string
+    required: true
+  - name: text11
+    label: GIZ Bangladesh • I led implementation of a national tech…
+    type: text
+    required: true
+  - name: text12
+    label: Environmental inspections. • Environmental inspections.
+    type: string
+    required: true
+  - name: text13
+    label: Environmental inspections. • I supported the RMG Sustainability Coun…
+    type: text
+    required: true
+  - name: text14
+    label: Environmental policy and trade. • Environmental policy and trade.
+    type: string
+    required: true
+  - name: text15
+    label: Environmental policy and trade. • I led an initiative to develop practica…
+    type: text
+    required: true
+  - name: text16
+    label: Institutional development. • Institutional development.
+    type: string
+    required: true
+  - name: text17
+    label: Institutional development. • I worked with the RSC on organisational…
+    type: text
+    required: true
+  - name: text18
+    label: Portfolio management • Portfolio management
+    type: string
+    required: true
+  - name: text19
+    label: Portfolio management • I managed more than €1 million across s…
+    type: text
+    required: true
+  - name: text20
+    label: RMG Sustainability Council • RMG Sustainability Council
+    type: string
+    required: true
+  - name: text21
+    label: RMG Sustainability Council • OSH Training Program Specialist
+    type: string
+    required: true
+  - name: text22
+    label: RMG Sustainability Council • At the RSC, I coordinated safety traini…
+    type: text
+    required: true
+  - name: text23
+    label: Chemical safety and environmental management. • Chemical safety and environmental
+      manag…
+    type: string
+    required: true
+  - name: text24
+    label: Chemical safety and environmental management. • I assessed risks in chemical
+      stores, dy…
+    type: text
+    required: true
+  - name: text25
+    label: Worker representation. • Worker representation.
+    type: string
+    required: true
+  - name: text26
+    label: Worker representation. • As the department’s labour liaison, I b…
+    type: text
+    required: true
+  - name: text27
+    label: Programme oversight. • Programme oversight.
+    type: string
+    required: true
+  - name: text28
+    label: Programme oversight. • I assessed how well safety and grievanc…
+    type: text
+    required: true
+  - name: text29
+    label: Social dialogue • Social dialogue
+    type: string
+    required: true
+  - name: text30
+    label: Social dialogue • I facilitated more than 150 sessions on…
+    type: text
+    required: true
+  - name: text31
+    label: Bangladesh Accord Foundation • Bangladesh Accord Foundation
+    type: string
+    required: true
+  - name: text32
+    label: Bangladesh Accord Foundation • Occupational Safety and Health Trainer
+    type: string
+    required: true
+  - name: text33
+    label: Bangladesh Accord Foundation • Under the Accord on Fire and Building S…
+    type: text
+    required: true
+  - name: text34
+    label: Environmental risks in textile processing. • Environmental risks in textile
+      processi…
+    type: string
+    required: true
+  - name: text35
+    label: Environmental risks in textile processing. • I worked with safety committees
+      to exam…
+    type: text
+    required: true
+  - name: text36
+    label: Corrective action. • Corrective action.
+    type: string
+    required: true
+  - name: text37
+    label: Corrective action. • I followed up with Accord engineers, re…
+    type: text
+    required: true
+  - name: text38
+    label: Worker rights. • Worker rights.
+    type: string
+    required: true
+  - name: text39
+    label: Worker rights. • I trained safety committee members on f…
+    type: text
+    required: true
+  - name: text40
+    label: Brand and union coordination • Brand and union coordination
+    type: string
+    required: true
+  - name: text41
+    label: Brand and union coordination • I coordinated with 2–10 international b…
+    type: text
+    required: true
+  - name: text42
+    label: Development Research Initiative (dRi) • Development Research Initiative
+      (dRi)
+    type: string
+    required: true
+  - name: text43
+    label: Development Research Initiative (dRi) • Research Assistant
+    type: string
+    required: true
+  - name: text44
+    label: Development Research Initiative (dRi) • I supported socio-economic studies
+      in B…
+    type: text
+    required: true
+  - name: text45
+    label: Development Research Initiative (dRi) • I analysed survey data in SPSS
+      and Exce…
+    type: text
+    required: true
+  - name: text46
+    label: Academic Background • Heading
+    type: string
+    required: true
+  - name: text47
+    label: MSc Climate Change Management • MSc Climate Change Management
+    type: string
+    required: true
+  - name: text48
+    label: MSc Climate Change Management • Hochschule Weihenstephan-Triesdorf, Ger…
+    type: string
+    required: true
+  - name: text49
+    label: MSc Geography and Environment • MSc Geography and Environment
+    type: string
+    required: true
+  - name: text50
+    label: MSc Geography and Environment • Jahangirnagar University, Bangladesh
+    type: string
+    required: true
+  - name: text51
+    label: BSc Geography and Environment • BSc Geography and Environment
+    type: string
+    required: true
+  - name: text52
+    label: BSc Geography and Environment • Jahangirnagar University, Bangladesh
+    type: string
+    required: true
+  - name: text53
+    label: BSc Geography and Environment • Certifications & Training
+    type: string
+    required: true
+  - name: text54
+    label: Occupational safety and health • Heading
+    type: string
+    required: true
+  - name: text55
+    label: Occupational safety and health • NEBOSH International General Certificat…
+    type: text
+    required: true
+  - name: text56
+    label: Sustainability and resource efficiency • Heading
+    type: string
+    required: true
+  - name: text57
+    label: Sustainability and resource efficiency • Energy Efficiency, GIZ (2025)
+    type: string
+    required: true
+  - name: text58
+    label: Sustainability and resource efficiency • Human Rights and Environmental
+      Due Dili…
+    type: string
+    required: true
+  - name: text59
+    label: Sustainability and resource efficiency • GRI Sustainability Reporting (2023)
+    type: string
+    required: true
+  - name: text60
+    label: Economic development and project management • Heading
+    type: string
+    required: true
+  - name: text61
+    label: Economic development and project management • Economic Policy and Inclusive
+      Prosperit…
+    type: string
+    required: true
+  - name: text62
+    label: Economic development and project management • Digital Transformation for
+      Sustainable …
+    type: text
+    required: true
+  - name: text63
+    label: Economic development and project management • ITCILO Academy (2025)
+    type: string
+    required: true
+  - name: text64
+    label: Economic development and project management • Effective Project Management
+      (2025)
+    type: string
+    required: true
+  - name: text65
+    label: Skills & Tools • Heading
+    type: string
+    required: true
+  - name: text66
+    label: Professional Expertise • Heading
+    type: string
+    required: true
+  - name: text67
+    label: Professional Expertise • Environmental Sustainability · Internat…
+    type: text
+    required: true
+  - name: text68
+    label: Geospatial & Analytical Tools · Basic • Heading
+    type: string
+    required: true
+  - name: text69
+    label: Geospatial & Analytical Tools · Basic • QGIS · ArcGIS · SPSS
+    type: string
+    required: true
+  - name: text70
+    label: Digital & Management Tools • Heading
+    type: string
+    required: true
+  - name: text71
+    label: Digital & Management Tools • Microsoft Office · SharePoint · Teams ·…
+    type: string
+    required: true
+  - name: text72
+    label: Currently Developing • Heading
+    type: string
+    required: true
+  - name: text73
+    label: Currently Developing • Remote Sensing · Spatial Analytics · R …
+    type: text
+    required: true
+  - name: text74
+    label: Research Direction • Heading
+    type: string
+    required: true
+  - name: text75
+    label: Research Direction • I used QGIS and R to compare road and r…
+    type: text
+    required: true
+- name: research
+  label: Research
+  type: file
+  path: content/research.json
+  fields:
+  - name: seo
+    label: Page and sharing description
+    type: text
+    required: true
+  - name: text1
+    label: Research • Heading
+    type: string
+    required: true
+  - name: text2
+    label: Research • I study how flooding affects transport …
+    type: text
+    required: true
+  - name: text3
+    label: Independent research • Heading
+    type: string
+    required: true
+  - name: text4
+    label: Independent research • Published on GitHub
+    type: string
+    required: true
+  - name: text5
+    label: Road and Railway Flood Exposure in Landkreis Freising • Heading
+    type: string
+    required: true
+  - name: text6
+    label: Road and Railway Flood Exposure in Landkreis Freising • Independent study
+    type: string
+    required: true
+  - name: text7
+    label: Road and Railway Flood Exposure in Landkreis Freising • How does the picture
+      change when we com…
+    type: text
+    required: true
+  - name: text8
+    label: Road and Railway Flood Exposure in Landkreis Freising • Share of mapped
+      length overlapping the …
+    type: text
+    required: true
+  - name: text9
+    label: Research Interests • Heading
+    type: string
+    required: true
+  - name: text10
+    label: Research Interests • Climate risk & adaptation
+    type: string
+    required: true
+  - name: text11
+    label: Research Interests • Which communities are most exposed to f…
+    type: string
+    required: true
+  - name: text12
+    label: Research Interests • Infrastructure resilience
+    type: string
+    required: true
+  - name: text13
+    label: Research Interests • Which transport links matter most for a…
+    type: text
+    required: true
+  - name: text14
+    label: Research Interests • GIS & remote sensing
+    type: string
+    required: true
+  - name: text15
+    label: Research Interests • How can satellite imagery complement lo…
+    type: string
+    required: true
+  - name: text16
+    label: Earlier Academic Work • Heading
+    type: string
+    required: true
+  - name: text17
+    label: Earlier Academic Work • Jahangirnagar University, Bangladesh · …
+    type: string
+    required: true
+  - name: text18
+    label: Earlier Academic Work • MSc
+    type: string
+    required: true
+  - name: text19
+    label: Earlier Academic Work • Land use and morphological change on Ch…
+    type: string
+    required: true
+  - name: text20
+    label: Earlier Academic Work • BSc
+    type: string
+    required: true
+  - name: text21
+    label: Earlier Academic Work • Institutional and policy dimensions of …
+    type: text
+    required: true
+- name: projects
+  label: Projects
+  type: file
+  path: content/projects.json
+  fields:
+  - name: seo
+    label: Page and sharing description
+    type: text
+    required: true
+  - name: text1
+    label: Projects • Heading
+    type: string
+    required: true
+  - name: text2
+    label: Projects • P01   /   Independent study
+    type: string
+    required: true
+  - name: text3
+    label: Projects • Published on GitHub · December 2026
+    type: string
+    required: true
+  - name: text4
+    label: Road and Railway Flood Exposure in Landkreis Freising • Heading
+    type: string
+    required: true
+  - name: text5
+    label: Road and Railway Flood Exposure in Landkreis Freising • How much of the
+      district’s road and rai…
+    type: text
+    required: true
+  - name: text6
+    label: Key Findings • Heading
+    type: string
+    required: true
+  - name: text7
+    label: Key Findings • Network
+    type: string
+    required: true
+  - name: text8
+    label: Key Findings • Length within flood extent
+    type: string
+    required: true
+  - name: text9
+    label: Key Findings • Share of mapped length
+    type: string
+    required: true
+  - name: text10
+    label: Key Findings • Roads
+    type: string
+    required: true
+  - name: text11
+    label: Key Findings • 392.25 km
+    type: string
+    required: true
+  - name: text12
+    label: Key Findings • Railways
+    type: string
+    required: true
+  - name: text13
+    label: Key Findings • 42.98 km
+    type: string
+    required: true
+  - name: text14
+    label: Key Findings • Roads accounted for more exposed kilome…
+    type: text
+    required: true
+  - name: text15
+    label: Key Findings • The analysis measures overlap on a map.…
+    type: text
+    required: true
+  - name: text16
+    label: Project Details • Heading
+    type: string
+    required: true
+  - name: text17
+    label: Project Details • Methodology
+    type: string
+    required: true
+  - name: text18
+    label: Project Details • I prepared the transport and flood laye…
+    type: text
+    required: true
+  - name: text19
+    label: Project Details • Data sources
+    type: string
+    required: true
+  - name: text20
+    label: Project Details • I combined OpenStreetMap roads and rail…
+    type: text
+    required: true
+  - name: text21
+    label: Project Details • Sensitivity checks and limitations
+    type: string
+    required: true
+  - name: text22
+    label: Project Details • When I excluded mapped bridges and tunn…
+    type: text
+    required: true
+  - name: text23
+    label: Project Details • Only 10 of the 24 municipalities had ma…
+    type: text
+    required: true
+  - name: text24
+    label: Project Details • Report and reproducibility
+    type: string
+    required: true
+  - name: text25
+    label: Project Details • The repository includes prepared spatia…
+    type: text
+    required: true
+- name: insights
+  label: Insights
+  type: file
+  path: content/insights.json
+  fields:
+  - name: seo
+    label: Page and sharing description
+    type: text
+    required: true
+  - name: text1
+    label: Insights • Heading
+    type: string
+    required: true
+  - name: text2
+    label: Insights • Notes on climate change, geospatial ana…
+    type: text
+    required: true
+- name: cv
+  label: CV
+  type: file
+  path: content/cv.json
+  fields:
+  - name: seo
+    label: Page and sharing description
+    type: text
+    required: true
+  - name: text1
+    label: Curriculum Vitae • Heading
+    type: string
+    required: true
+  - name: text2
+    label: Curriculum Vitae • I spent over a decade working on indust…
+    type: text
+    required: true
+  - name: text3
+    label: Curriculum Vitae • Download CV (PDF)
+    type: string
+    required: true
+  - name: text4
+    label: Curriculum Vitae • GitHub ↗
+    type: string
+    required: true
+  - name: text5
+    label: Experience and education • Heading
+    type: string
+    required: true
+  - name: text6
+    label: Experience and education • My full profile covers my work in Bangl…
+    type: text
+    required: true
+- name: contact
+  label: Contact
+  type: file
+  path: content/contact.json
+  fields:
+  - name: seo
+    label: Page and sharing description
+    type: text
+    required: true
+  - name: text1
+    label: Let’s Connect • Heading
+    type: string
+    required: true
+  - name: text2
+    label: Let’s Connect • I welcome research collaborations and c…
+    type: text
+    required: true
+  - name: text3
+    label: Let’s Connect • GitHub ↗
+    type: string
+    required: true
+  - name: alt4
+    label: Let’s Connect • Image description
+    type: text
+    required: true
+- name: footer
+  label: Footer
+  type: file
+  path: content/footer.json
+  fields:
+  - name: text0
+    label: Get in Touch • Heading
+    type: string
+    required: true
+  - name: text1
+    label: Get in Touch • I welcome conversations about climate r…
+    type: text
+    required: true
+  - name: text2
+    label: Connect • Heading
+    type: string
+    required: true
+  - name: text3
+    label: Connect • GitHub · towfikorno ↗
+    type: string
+    required: true
+  - name: text4
+    label: Quick Links • Heading
+    type: string
+    required: true
+  - name: text5
+    label: Quick Links • Built with Quarto · Hosted on GitHub Pa…
+    type: string
+    required: true
+  - name: text6
+    label: Quick Links • Image credits
+    type: string
+    required: true
+  - name: text7
+    label: Quick Links • The Bangladesh, Germany and flood expos…
+    type: text
+    required: true
+- name: articles
+  label: Insight articles
+  type: collection
+  path: articles
+  format: json
+  filename: "{primary}.json"
+  fields:
+    - {name: title, label: Title, type: string, required: true}
+    - {name: date, label: Publication date, type: date, required: true}
+    - {name: description, label: Summary, type: text, required: true}
+    - {name: cover, label: Cover, type: image, required: true, options: {media: images}}
+    - {name: alt, label: Image description, type: string, required: true}
+    - {name: topic, label: Topic, type: string, required: true}
+    - {name: article, label: Article (separate paragraphs with blank lines), type: text, required: true}
+    - {name: publish, label: Include in published website, type: boolean, default: false}

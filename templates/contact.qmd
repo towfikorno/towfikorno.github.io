@@ -1,0 +1,69 @@
+---
+pagetitle: "Contact"
+description-meta: @@contact.seo@@
+page-layout: full
+toc: false
+css: contact.css
+resources:
+  - @@mediafiles.map@@
+# MTI sharing v1
+open-graph:
+  description: @@contact.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+twitter-card:
+  description: @@contact.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+  card-style: summary_large_image
+include-in-header:
+  text: |
+    <meta property="og:url" content="https://towfikulislam.com/contact.html">
+---
+
+```{=html}
+<div id="mti-contact">
+  <div class="contact-copy">
+    <h1>@@contact.text1@@</h1>
+    <p class="contact-intro">@@contact.text2@@</p>
+    <div class="contact-address">
+      <a href="mailto:@@identity.email@@"><i class="bi bi-envelope" aria-hidden="true"></i><span id="contact-email">@@identity.email@@</span></a>
+      <button type="button" id="contact-copy-button" aria-label="Copy email address" hidden>
+        <i class="bi bi-clipboard" aria-hidden="true"></i> Copy
+      </button>
+    </div>
+    <div class="contact-feedback" role="status" aria-live="polite"></div>
+    <a class="contact-send" href="mailto:@@identity.email@@">Send email <span aria-hidden="true">↗</span></a>
+    <nav aria-label="Professional profiles">
+      <a href="@@identity.linkedin@@" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn ↗</a>
+      <a href="@@identity.github@@" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> @@contact.text3@@</a>
+    </nav>
+  </div>
+  <div class="contact-location">
+    <img src="@@mediafiles.map@@" width="1200" height="1600" alt="@@contact.alt4@@">
+    <p><i class="bi bi-geo-alt" aria-hidden="true"></i> @@identity.location@@</p>
+  </div>
+</div>
+<script>
+(() => {
+  const panel = document.getElementById('mti-contact');
+  const button = panel.querySelector('button');
+  const email = panel.querySelector('#contact-email');
+  const status = panel.querySelector('.contact-feedback');
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(email.textContent.trim());
+      status.textContent = 'Email address copied.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(email);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Use your device’s Copy command to copy the selected address.';
+    }
+  });
+})();
+</script>
+```

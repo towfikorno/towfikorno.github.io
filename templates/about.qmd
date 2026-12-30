@@ -1,0 +1,130 @@
+---
+pagetitle: "About Me"
+description-meta: @@about.seo@@
+page-layout: custom
+toc: false
+css: about.css
+resources:
+  - @@mediafiles.globe@@
+# MTI sharing v1
+open-graph:
+  description: @@about.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+twitter-card:
+  description: @@about.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+  card-style: summary_large_image
+include-in-header:
+  text: |
+    <meta property="og:url" content="https://towfikulislam.com/about.html">
+---
+
+```{=html}
+<div class="bio">
+<section class="bio-intro">
+  <div class="bio-wrap bio-head">
+    <div>
+      <h1>@@about.text1@@</h1>
+      <p>@@about.text2@@</p>
+      <div class="bio-actions">
+        <a href="cv.html">View CV →</a>
+        <a href="mailto:@@identity.email@@">Get in Touch</a>
+      </div>
+    </div>
+    <img src="@@mediafiles.globe@@" width="1600" height="1600" alt="@@about.alt3@@">
+  </div>
+</section>
+
+<section id="timeline" class="bio-wrap">
+  <h2>@@about.text4@@</h2>
+  <details id="gwi">
+    <summary><span><strong>@@about.text5@@</strong><small>@@about.text6@@</small></span><span class="bio-date">@@about.text7@@</span></summary>
+    <div class="bio-copy"><p>@@about.text8@@</p>
+      <a href="https://geospatialworks.com.bd/" target="_blank" rel="noopener noreferrer">Visit Geospatial Works ↗</a></div>
+  </details>
+  <details id="giz">
+    <summary><span><strong>@@about.text9@@</strong><small>@@about.text10@@</small></span><span class="bio-date"><span><time datetime="2023-06">Jun 2023</time> – <time datetime="2026-10">Oct 2026</time></span></span></summary>
+    <div class="bio-copy"><p>@@about.text11@@</p>
+      <ul class="career-work career-detail">
+        <li><strong>@@about.text12@@</strong> @@about.text13@@</li>
+        <li><strong>@@about.text14@@</strong> @@about.text15@@</li>
+        <li><strong>@@about.text16@@</strong> @@about.text17@@</li>
+      </ul>
+      <p class="career-highlight"><strong>@@about.text18@@</strong> @@about.text19@@</p></div>
+  </details>
+  <details id="rsc">
+    <summary><span><strong>@@about.text20@@</strong><small>@@about.text21@@</small></span><span class="bio-date"><span><time datetime="2020-06">Jun 2020</time> – <time datetime="2023-06">Jun 2023</time></span></span></summary>
+    <div class="bio-copy"><p>@@about.text22@@</p>
+      <ul class="career-work career-detail">
+        <li><strong>@@about.text23@@</strong> @@about.text24@@</li>
+        <li><strong>@@about.text25@@</strong> @@about.text26@@</li>
+        <li><strong>@@about.text27@@</strong> @@about.text28@@</li>
+      </ul>
+      <p class="career-highlight"><strong>@@about.text29@@</strong> @@about.text30@@</p></div>
+  </details>
+  <details id="accord">
+    <summary><span><strong>@@about.text31@@</strong><small>@@about.text32@@</small></span><span class="bio-date"><span><time datetime="2016-10">Oct 2016</time> – <time datetime="2020-05">May 2020</time></span></span></summary>
+    <div class="bio-copy"><p>@@about.text33@@</p>
+      <ul class="career-work career-detail">
+        <li><strong>@@about.text34@@</strong> @@about.text35@@</li>
+        <li><strong>@@about.text36@@</strong> @@about.text37@@</li>
+        <li><strong>@@about.text38@@</strong> @@about.text39@@</li>
+      </ul>
+      <p class="career-highlight"><strong>@@about.text40@@</strong> @@about.text41@@</p></div>
+  </details>
+  <details id="dri">
+    <summary><span><strong>@@about.text42@@</strong><small>@@about.text43@@</small></span><span class="bio-date"><span><time datetime="2015-05">May 2015</time> – <time datetime="2016-09">Sep 2016</time></span></span></summary>
+    <div class="bio-copy"><p>@@about.text44@@</p>
+      <p class="career-research">@@about.text45@@</p></div>
+  </details>
+</section>
+
+<section class="bio-band">
+  <div class="bio-wrap bio-columns">
+    <div>
+      <h2>@@about.text46@@</h2>
+      <p><strong>@@about.text47@@</strong><br>@@about.text48@@</p>
+      <p><strong>@@about.text49@@</strong><br>@@about.text50@@</p>
+      <p><strong>@@about.text51@@</strong><br>@@about.text52@@</p>
+      <details>
+        <summary>@@about.text53@@</summary>
+        <h3>@@about.text54@@</h3>
+        <p>@@about.text55@@</p>
+              <h3>@@about.text56@@</h3>
+        <ul><li>@@about.text57@@</li><li>@@about.text58@@</li><li>@@about.text59@@</li></ul>
+              <h3>@@about.text60@@</h3>
+        <ul><li>@@about.text61@@</li><li>@@about.text62@@</li><li>@@about.text63@@</li><li>@@about.text64@@</li></ul>
+      </details>
+    </div>
+    <div>
+      <h2>@@about.text65@@</h2>
+      <h3>@@about.text66@@</h3>
+      <p>@@about.text67@@</p>
+      <h3>@@about.text68@@</h3>
+      <p>@@about.text69@@</p>
+      <h3>@@about.text70@@</h3>
+      <p>@@about.text71@@</p>
+      <h3>@@about.text72@@</h3>
+      <p>@@about.text73@@</p>
+    </div>
+  </div>
+</section>
+<section class="bio-wrap bio-bar">
+  <div>
+    <h2>@@about.text74@@</h2>
+    <p>@@about.text75@@</p>
+  </div>
+  <a class="bio-more" href="research.html">Explore Research →</a>
+</section>
+</div>
+<script>
+function showCareerEntry() {
+  const entry = document.getElementById(location.hash.slice(1));
+  if (entry && entry.matches('.bio #timeline details')) entry.open = true;
+}
+showCareerEntry();
+window.addEventListener('hashchange', showCareerEntry);
+</script>
+```

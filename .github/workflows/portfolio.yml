@@ -1,0 +1,43 @@
+name: Portfolio preview and optional deployment
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: '1.11.10'
+      - run: python3 build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website-preview
+          path: preview/
+          retention-days: 5
+      - uses: actions/upload-pages-artifact@v4
+        if: vars.MTI_PUBLISH == 'yes' && github.ref == 'refs/heads/main'
+        with:
+          path: preview
+  deploy:
+    needs: render
+    if: vars.MTI_PUBLISH == 'yes' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

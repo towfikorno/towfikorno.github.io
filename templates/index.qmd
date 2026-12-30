@@ -1,0 +1,146 @@
+---
+pagetitle: @@identity.name@@
+description-meta: @@index.seo@@
+page-layout: custom
+toc: false
+css: home.css
+resources:
+  - @@mediafiles.globe@@
+  - @@mediafiles.hero@@
+  - @@mediafiles.portrait@@
+  - @@mediafiles.bangladesh@@
+  - @@mediafiles.germany@@
+  - @@mediafiles.flood@@
+# MTI sharing v1
+open-graph:
+  description: @@index.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+twitter-card:
+  description: @@index.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+  card-style: summary_large_image
+include-in-header:
+  text: |
+    <meta property="og:url" content="https://towfikulislam.com/">
+---
+
+```{=html}
+<div class="mti-home">
+
+  <!-- 1. Introduction -->
+  <section class="mh-hero">
+    <div class="mh-wrap">
+      <h1>@@identity.name@@</h1>
+      <p class="mh-tagline">@@index.text1@@</p>
+      <p class="mh-intro">@@index.text2@@</p>
+      <div class="mh-actions">
+        <a class="mh-button mh-primary" href="projects.html">Explore Projects →</a>
+        <a href="about.html#timeline">My Experience →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Career highlights -->
+  <section class="mh-wrap mh-stats" aria-label="Career highlights">
+    <p><strong>@@index.text3@@</strong>@@index.text4@@</p>
+    <p><strong>@@index.text5@@</strong>@@index.text6@@</p>
+    <p><strong>@@index.text7@@</strong>@@index.text8@@</p>
+    <p><strong>@@index.text9@@</strong>@@index.text10@@</p>
+  </section>
+
+  <!-- 3. Profile -->
+  <section class="mh-wrap mh-profile">
+    <img src="@@mediafiles.portrait@@" alt="@@identity.name@@">
+    <div>
+      <h2>@@index.text11@@</h2>
+      <p>@@index.text12@@</p>
+      <details class="mh-full">
+        <summary><span class="mh-read">@@index.text13@@</span><span class="mh-close">@@index.text14@@</span></summary>
+        <div class="mh-bio">
+          <p class="about-highlight">
+        @@index.text15@@
+      </p>
+
+      <p>
+        @@index.text16@@
+      </p>
+
+      <p>
+        @@index.text17@@
+      </p>
+
+      <p>
+        @@index.text18@@
+      </p>
+
+      <p>
+        @@index.text19@@
+      </p>
+          <div class="mh-actions">
+            <a href="about.html">Visit About page →</a>
+            <a href="@@identity.github@@" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 4. Current affiliation -->
+  <section class="mh-gwi" id="gwi-affiliation">
+    <div class="mh-wrap">
+      <div>
+        <p class="mh-label">@@index.text20@@</p>
+        <h2>@@index.text21@@</h2>
+        <p>@@index.text22@@</p>
+      </div>
+      <img src="@@mediafiles.globe@@" width="1600" height="1600"
+           alt="@@index.alt23@@" loading="lazy">
+      <a class="mh-button" href="https://geospatialworks.com.bd/" target="_blank" rel="noopener noreferrer">Visit Geospatial Works ↗</a>
+    </div>
+  </section>
+
+  <!-- 5. Journey -->
+  <section class="mh-wrap mh-journey">
+    <h2>@@index.text24@@</h2>
+    <div class="mh-countries">
+      <article>
+        <img src="@@mediafiles.bangladesh@@" alt="@@index.alt25@@" loading="lazy">
+        <div><h3>@@index.text26@@</h3><p>@@index.text27@@</p></div>
+      </article>
+      <article>
+        <img src="@@mediafiles.germany@@" alt="@@index.alt28@@" loading="lazy">
+        <div><h3>@@index.text29@@</h3><p>@@index.text30@@</p></div>
+      </article>
+    </div>
+    <p class="mh-credit">@@index.text31@@</p>
+  </section>
+
+  <!-- 6. Featured project -->
+  <section class="mh-project">
+    <div class="mh-wrap mh-project-heading"><h2>@@index.text32@@</h2></div>
+    <div class="mh-wrap">
+      <figure>
+        <img src="@@mediafiles.flood@@" alt="@@index.alt33@@" loading="lazy">
+        <figcaption class="mh-credit">@@index.text34@@</figcaption>
+      </figure>
+      <div>
+        <p class="mh-label">@@index.text35@@</p>
+        <h3>@@index.text36@@</h3>
+        <p>@@index.text37@@</p>
+        <a href="projects.html">View project →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Research -->
+  <section class="mh-wrap mh-research">
+    <div>
+      <h2>@@index.text38@@</h2>
+      <p>@@index.text39@@</p>
+    </div>
+    <a class="mh-button" href="research.html">Explore Research →</a>
+  </section>
+</div>
+```

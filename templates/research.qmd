@@ -1,0 +1,85 @@
+---
+pagetitle: "Research"
+description: @@research.seo@@
+page-layout: custom
+toc: false
+css: research.css
+# MTI sharing v1
+open-graph:
+  description: @@research.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+twitter-card:
+  description: @@research.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+  card-style: summary_large_image
+include-in-header:
+  text: |
+    <meta property="og:url" content="https://towfikulislam.com/research.html">
+---
+
+```{=html}
+<div class="mti-study">
+  <header class="rs-wrap rs-intro">
+    <h1>@@research.text1@@</h1>
+    <p>@@research.text2@@</p>
+  </header>
+
+  <section class="rs-wrap rs-study" id="flood-exposure" aria-labelledby="rs-current">
+    <div class="rs-meta">
+      <h2 id="rs-current">@@research.text3@@</h2>
+      <span>@@research.text4@@</span>
+    </div>
+    <div class="rs-grid">
+      <div>
+        <h3>@@research.text5@@</h3>
+        <p class="rs-place">@@identity.location@@ <span>·</span> @@research.text6@@</p>
+        <p>@@research.text7@@</p>
+        <a class="rs-link" href="projects.html">View findings and methods →</a>
+      </div>
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-labelledby="share-title share-desc">
+          <title id="share-title">Share of mapped network within the flood extent</title>
+          <desc id="share-desc">Roads 14.58 percent. Railways 27.58 percent. Both bars use the same zero to thirty percent scale.</desc>
+          <rect width="400" height="225" rx="6" fill="#eff7f0"/>
+          <g font-family="Segoe UI, Arial, sans-serif" fill="#062622" font-size="16">
+            <text x="20" y="32" font-weight="700">Share within the flood extent</text>
+            <text x="20" y="66">Roads</text>
+            <text x="380" y="66" text-anchor="end" font-weight="700">14.58%</text>
+            <rect x="20" y="78" width="360" height="15" fill="#d7e7db"/>
+            <rect x="20" y="78" width="174.96" height="15" fill="#347a35"/>
+            <text x="20" y="129">Railways</text>
+            <text x="380" y="129" text-anchor="end" font-weight="700">27.58%</text>
+            <rect x="20" y="141" width="360" height="15" fill="#d7e7db"/>
+            <rect x="20" y="141" width="330.96" height="15" fill="#075044"/>
+            <path d="M20 171H380M20 171v5M140 171v5M260 171v5M380 171v5" stroke="#718a80" fill="none"/>
+            <g font-size="14"><text x="20" y="197">0%</text><text x="140" y="197" text-anchor="middle">10%</text><text x="260" y="197" text-anchor="middle">20%</text><text x="380" y="197" text-anchor="end">30%</text></g>
+          </g>
+        </svg>
+        <figcaption>@@research.text8@@ <a href="https://github.com/towfikorno/freising-transport-flood-exposure#findings">Source on GitHub ↗</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="rs-band" id="interests">
+    <div class="rs-wrap">
+      <h2>@@research.text9@@</h2>
+      <dl>
+        <div><dt>@@research.text10@@</dt><dd>@@research.text11@@</dd></div>
+        <div><dt>@@research.text12@@</dt><dd>@@research.text13@@</dd></div>
+        <div><dt>@@research.text14@@</dt><dd>@@research.text15@@</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="rs-wrap rs-earlier" id="academic-work">
+    <h2>@@research.text16@@</h2>
+    <p>@@research.text17@@</p>
+    <dl>
+      <div><dt>@@research.text18@@</dt><dd>@@research.text19@@</dd></div>
+      <div><dt>@@research.text20@@</dt><dd>@@research.text21@@</dd></div>
+    </dl>
+  </section>
+</div>
+```

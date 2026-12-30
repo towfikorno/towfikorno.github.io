@@ -1,0 +1,50 @@
+project:
+  type: website
+  resources:
+    - @@mediafiles.share@@
+
+website:
+  # MTI social preview
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
+  title: @@identity.name@@
+  site-url: "https://towfikulislam.com"
+  description: "Sustainable Development, Climate Change and Geospatial Intelligence"
+  search: false
+
+  navbar:
+    title: "MTI"
+    background: "#062622"
+    foreground: "#FFFFFF"
+    pinned: true
+    right:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: projects.qmd
+        text: Projects
+      - href: insights.qmd
+        text: Insights
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css:
+      - styles.css
+      - footer.css
+      - typography.css
+      - mobile.css
+    include-after-body: footer.html
+    toc: false
