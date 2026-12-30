@@ -1,0 +1,114 @@
+author: "Md. Towfikul Islam"
+date-format: "D MMMM YYYY"
+toc: true
+toc-title: "On this page"
+toc-location: right
+title-block-banner: false
+freeze: auto
+draft: true
+format:
+  html:
+    include-in-header:
+      - text: |
+          <style>
+          #quarto-document-content {font: 16px/1.72 "Segoe UI",Arial,sans-serif; color:#223834}
+          #title-block-header .title {font-size:clamp(28px,3vw,37px);line-height:1.16;font-weight:800;color:#062622;margin:18px 0 12px}
+          #title-block-header .title:after {content:"";display:block;width:60px;height:4px;background:#d4fc32;margin-top:15px}
+          #title-block-header .subtitle {font-size:18px;line-height:1.5;color:#425650;margin:10px 0}
+          #title-block-header .description {display:none}
+          #title-block-header .quarto-categories {display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+          #title-block-header .quarto-category {font:600 13px/1.5 "Segoe UI",sans-serif;text-transform:none;color:#20532e;background:#e4f4e7;border:0;border-radius:6px;padding:3px 9px;margin:0;opacity:1}
+          #title-block-header .quarto-title-meta {display:flex;flex-wrap:wrap;align-items:center;gap:6px 15px;font-size:14px;color:#425650;margin:12px 0}
+          #title-block-header .quarto-title-meta-heading {display:none}
+          #title-block-header .quarto-title-meta p {margin:0}
+          #quarto-document-content h2 {font-size:clamp(21px,2vw,25px);border:0;margin:1.5em 0 .45em;padding:0;line-height:1.3}
+          #quarto-document-content section[id] {scroll-margin-top:100px}
+          .essay-cover {display:block;width:100%;aspect-ratio:3.5;object-fit:cover;border-radius:9px;margin-top:20px}
+          .essay-back,.essay-links a {color:#266331;font-size:15px;font-weight:600;text-decoration:none}
+          .essay-back:hover,.essay-links a:hover {text-decoration:underline}
+          #TOC .nav-link {color:#344a45;font-size:14px;line-height:1.45}
+          #TOC .nav-link.active {color:#286532!important;border-left:3px solid #86bc23!important;font-weight:700}
+          .essay-links {font:14px/1.5 "Segoe UI",sans-serif;color:#062622;margin-top:24px;border-top:1px solid #d5dedb;padding:16px 0}
+          .essay-links strong {display:block;font-size:16px;margin-bottom:9px}
+          .essay-share {display:flex;flex-wrap:wrap;gap:7px}
+          .essay-share :is(a,button) {display:grid;place-items:center;width:34px;height:34px;border:1px solid #42625a;background:white;border-radius:6px;color:#062622;font-size:17px}
+          .essay-share :is(a,button):hover {background:#d4fc32}
+          .essay-links p {font-size:13px;overflow-wrap:anywhere;margin:8px 0}
+          .essay-links .related {display:block;margin-top:18px;border-top:1px solid #d5dedb;padding-top:14px}
+          @media(max-width:700px){.essay-cover{aspect-ratio:2}.essay-share :is(a,button){width:42px;height:42px}}
+          </style>
+          <script>
+          document.addEventListener('DOMContentLoaded', () => {
+            const main = document.querySelector('#quarto-document-content');
+            const header = document.querySelector('#title-block-header');
+            if (!main || !header) return;
+            const make = (tag, text, cls) => {
+              const node = document.createElement(tag);
+              if (text) node.textContent = text;
+              if (cls) node.className = cls;
+              return node;
+            };
+            const page = new URL(location.href);
+            page.hash = page.search = '';
+            const freising = page.pathname.includes('/posts/flood-exposure/');
+            const back = make('a','← Back to Insights','essay-back');
+            back.href = '../../insights.html';
+            header.prepend(back);
+            const title = header.querySelector('h1')?.textContent.trim() || document.title;
+            const words = [...main.querySelectorAll('section p')].map(p=>p.textContent).join(' ').trim();
+            if (words) header.querySelector('.quarto-title-meta')?.append(make('span',Math.ceil(words.split(/\s+/).length/220)+' min read'));
+            // Each post can supply its own cover.webp beside index.qmd.
+            const cover = make('img',null,'essay-cover');
+            cover.alt = freising ? 'Illustrative aerial view of floodwater around a rural road' : '';
+            cover.onload = () => header.append(cover);
+            cover.src = 'cover.webp';
+            const box = make('div',null,'essay-links');
+            const bar = make('div',null,'essay-share');
+            const status = make('p');
+            status.setAttribute('role','status');
+            box.append(make('strong','Share this article'),bar,status);
+            const live = page.protocol === 'https:' && ['towfikulislam.com','www.towfikulislam.com','towfikorno.github.io'].includes(page.hostname);
+            const url = encodeURIComponent(page.href);
+            const label = encodeURIComponent(title);
+            const destinations = [
+              ['LinkedIn','linkedin','https://www.linkedin.com/sharing/share-offsite/?url='+url],
+              ['Facebook','facebook','https://www.facebook.com/sharer/sharer.php?u='+url],
+              ['WhatsApp','whatsapp','https://wa.me/?text='+label+'%20'+url],
+              ['X','twitter-x','https://twitter.com/intent/tweet?text='+label+'&url='+url],
+              ['Copy link','link-45deg','']
+            ];
+            for (const [name,icon,target] of destinations) {
+              const item = make(live && target ? 'a':'button');
+              item.title = name;
+              item.setAttribute('aria-label',name);
+              const glyph = make('i',null,'bi bi-'+icon);
+              glyph.setAttribute('aria-hidden','true');
+              item.append(glyph);
+              if (live && target) {
+                item.href = target;
+                item.target = '_blank';
+                item.rel = 'noopener noreferrer';
+              } else {
+                item.type = 'button';
+                item.onclick = async () => {
+                  if (!live) { status.textContent = 'Sharing is available on the published site.'; return; }
+                  try { await navigator.clipboard.writeText(page.href); status.textContent = 'Link copied.'; }
+                  catch { status.textContent = page.href; }
+                };
+              }
+              bar.append(item);
+            }
+            if (freising) {
+              const project = make('a','Freising transport flood exposure ↗');
+              project.href = 'https://github.com/towfikorno/freising-transport-flood-exposure';
+              box.append(make('strong','Related project','related'),project);
+            }
+            const toc = document.querySelector('#TOC');
+            const position = () => {
+              if (toc && toc.getClientRects().length && innerWidth >= 992) toc.append(box);
+              else main.append(box);
+            };
+            position();
+            window.addEventListener('resize',position);
+          });
+          </script>

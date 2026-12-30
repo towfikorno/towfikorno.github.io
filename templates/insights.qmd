@@ -1,0 +1,125 @@
+---
+pagetitle: "Insights"
+description-meta: @@insights.seo@@
+page-layout: full
+toc: false
+css: insights.css
+listing:
+  id: essays
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: false
+  filter-ui: false
+  sort-ui: false
+  page-size: 1000
+  fields: [image, title, description, date, author, categories, reading-time]
+# MTI sharing v1
+open-graph:
+  description: @@insights.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+twitter-card:
+  description: @@insights.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+  card-style: summary_large_image
+include-in-header:
+  text: |
+    <meta property="og:url" content="https://towfikulislam.com/insights.html">
+---
+
+::: {.mti-insights}
+```{=html}
+<header>
+  <h1>@@insights.text1@@</h1>
+  <p>@@insights.text2@@</p>
+</header>
+<div class="essay-tools" hidden>
+  <div class="topics" role="group" aria-label="Filter by topic"></div>
+  <input type="search" placeholder="Search articles" aria-label="Search articles">
+</div>
+<div class="essay-results" hidden></div>
+<p class="essay-message" role="status"></p>
+```
+
+::: {#essays}
+:::
+
+```{=html}
+<script>
+window.addEventListener('load', () => {
+  const root = document.querySelector('.mti-insights');
+  const source = root.querySelector('#listing-essays, #essays, .quarto-listing');
+  if (!source) return;
+  const rows = [...source.querySelectorAll('.quarto-post')];
+  if (!rows.length) return;
+  const results = root.querySelector('.essay-results');
+  const topics = root.querySelector('.topics');
+  const search = root.querySelector('input');
+  const message = root.querySelector('.essay-message');
+  const el = (tag, text) => {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    return node;
+  };
+  // Keep the original Quarto list available if its markup changes.
+  const posts = rows.map((row, i) => {
+    const read = selector => row.querySelector(selector)?.textContent.trim();
+    const title = read('.listing-title');
+    const href = row.querySelector('.listing-title a, a.listing-title, a[href]')?.href;
+    if (!title || !href) return null;
+    const tags = [...row.querySelectorAll('.listing-category')].map(n => n.textContent.trim());
+    const card = el('article');
+    const img = row.querySelector('img');
+    if (img) {
+      const cover = el('a');
+      cover.href = href;
+      cover.setAttribute('aria-label', title);
+      const photo = el('img');
+      photo.src = img.getAttribute('data-src') || img.src;
+      photo.alt = '';
+      cover.append(photo);
+      card.append(cover);
+    } else card.className = 'text-only';
+    const body = el('div');
+    if (!i) body.append(el('strong', 'Featured article'));
+    const heading = el('h2');
+    const link = el('a', title);
+    link.href = href;
+    heading.append(link);
+    const time = read('.listing-reading-time');
+    const meta = [read('.listing-author'), read('.listing-date'),
+      time && (/read/i.test(time) ? time : time + ' read')].filter(Boolean);
+    const more = el('a', 'Read article →');
+    more.href = href;
+    more.setAttribute('aria-label', 'Read article — ' + title);
+    body.append(heading, el('small', meta.join(' · ')), el('p', read('.listing-description')), more);
+    card.append(body);
+    return {card, tags, text: row.textContent.toLowerCase()};
+  });
+  if (posts.some(p => !p)) return;
+  let active = '';
+  function filter() {
+    const query = search.value.trim().toLowerCase();
+    const matches = posts.filter(p => (!active || p.tags.includes(active)) && p.text.includes(query));
+    results.replaceChildren(...matches.map(p => p.card));
+    message.textContent = matches.length ? '' : 'No articles match. Try another topic or clear the search.';
+    for (const b of topics.children) b.setAttribute('aria-pressed', String(b.value === active));
+  }
+  for (const topic of ['', ...new Set(posts.flatMap(p => p.tags))]) {
+    const button = el('button', topic || 'All (' + posts.length + ')');
+    button.type = 'button';
+    button.value = topic;
+    button.onclick = () => { active = topic; filter(); };
+    topics.append(button);
+  }
+  search.oninput = filter;
+  filter();
+  source.hidden = true;
+  results.hidden = false;
+  root.querySelector('.essay-tools').hidden = false;
+});
+</script>
+```
+:::

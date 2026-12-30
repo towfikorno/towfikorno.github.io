@@ -1,0 +1,214 @@
+/* Quarto can move the first heading into its page header. */
+#quarto-document-content:has(#mti-contact) #title-block-header {
+  width: min(1120px, 89%);
+  margin: 32px auto 0;
+  padding: 0;
+}
+#quarto-document-content:has(#mti-contact h1) #title-block-header {
+  display: none;
+}
+#mti-contact {
+  --pine: #062622;
+  --lime: #d4fc32;
+  margin: 24px auto 36px;
+  width: min(1120px, 89%);
+  display: grid;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  font: 16px/1.6 "Segoe UI", Arial, sans-serif;
+  color: #304542;
+}
+#quarto-document-content:has(#mti-contact) #title-block-header h1,
+#mti-contact h1 {
+  font: 800 clamp(28px, 2.5vw, 32px)/1.2 "Segoe UI", Arial, sans-serif;
+  color: #062622;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+#quarto-document-content:has(#mti-contact) #title-block-header h1::after,
+#mti-contact h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #d4fc32;
+  border-radius: 3px;
+  margin-top: 12px;
+}
+#mti-contact .contact-intro {
+  margin: 18px 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #cbdcd4;
+  max-width: 55ch;
+}
+#mti-contact a {
+  color: var(--pine);
+  text-decoration: none;
+  font-weight: 650;
+}
+#mti-contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+#mti-contact :focus-visible { outline: 3px solid #347a35; outline-offset: 4px; }
+#mti-contact :is(.contact-address, nav) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  align-items: center;
+}
+#mti-contact a, #mti-contact button:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 36px;
+  max-width: 100%;
+}
+#mti-contact #contact-email { overflow-wrap: anywhere; user-select: all; }
+#mti-contact .contact-address i.bi-envelope { font-size: 21px; }
+#mti-contact button {
+  background: #e5f3e8;
+  color: var(--pine);
+  font: 600 14px/1.4 "Segoe UI", Arial, sans-serif;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 13px;
+  cursor: pointer;
+}
+#mti-contact button:hover { background: #cce8d2; }
+#mti-contact .contact-feedback { color: #286532; font-size: 14px; }
+#mti-contact .contact-send {
+  background: var(--lime);
+  border-radius: 6px;
+  padding: 9px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+#mti-contact .contact-send:hover { background: #e5ff82; text-decoration: none; }
+#mti-contact nav { font-size: 15px; gap: 8px 26px; }
+#mti-contact nav i { font-size: 18px; }
+#mti-contact .bi-linkedin { color: #0a66c2; }
+#mti-contact .contact-location { text-align: center; }
+#mti-contact .contact-location img {
+  display: block;
+  width: min(100%, 276px);
+  height: auto;
+  margin: auto;
+}
+#mti-contact .contact-location p { margin: 8px 0 0; font-size: 15px; color: var(--pine); }
+@media (max-width: 760px) {
+  #mti-contact { grid-template-columns: 1fr; gap: 24px; }
+  #mti-contact .contact-location img { width: min(66%, 200px); }
+  #mti-contact .contact-address { font-size: 15px; gap: 8px 12px; }
+  #mti-contact button:not([hidden]), #mti-contact nav a { min-height: 42px; }
+}
+
+/* =========================================
+   COMPACT CONTACT PAGE
+   ========================================= */
+
+@media (min-width: 992px) {
+
+  /* Remove unnecessary Quarto spacing */
+
+  #quarto-content:has(#mti-contact) {
+    min-height: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  #quarto-document-content:has(#mti-contact) {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  /* Page heading */
+
+  #quarto-document-content:has(#mti-contact)
+  #title-block-header {
+    margin: 20px auto 0 !important;
+    padding: 0 !important;
+  }
+
+  #quarto-document-content:has(#mti-contact)
+  #title-block-header h1 {
+    font-size: 28px !important;
+    margin: 0 !important;
+  }
+
+  #quarto-document-content:has(#mti-contact)
+  #title-block-header h1::after {
+    width: 52px;
+    height: 4px;
+    margin-top: 10px;
+  }
+
+  /* Compact main content */
+
+  #mti-contact {
+    margin: 8px auto 20px !important;
+    grid-template-columns: 55% 40%;
+    gap: 5%;
+    align-items: center;
+    font-size: 15px;
+  }
+
+  /* Introductory text */
+
+  #mti-contact .contact-intro {
+    margin: 0 0 12px;
+    padding-bottom: 14px;
+    line-height: 1.6;
+  }
+
+  /* Germany map */
+
+  #mti-contact .contact-location img {
+    width: clamp(155px, 23vh, 215px);
+    height: auto;
+  }
+
+  #mti-contact .contact-location p {
+    margin-top: 4px;
+    font-size: 14px;
+  }
+
+  /* Email and social links */
+
+  #mti-contact .contact-address {
+    font-size: 15px;
+  }
+
+  #mti-contact .contact-send {
+    margin: 12px 0;
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+
+  #mti-contact nav {
+    font-size: 14px;
+    gap: 22px;
+  }
+
+  /* Compact footer on Contact page only */
+
+  body:has(#mti-contact) #mti-footer {
+    padding-top: 18px;
+    padding-bottom: 15px;
+  }
+
+  body:has(#mti-contact) #mti-footer .mt-columns {
+    padding-block: 12px;
+  }
+
+  body:has(#mti-contact) #mti-footer .mt-intro {
+    padding-bottom: 12px;
+  }
+
+  body:has(#mti-contact) #mti-footer .mt-bottom {
+    padding-top: 10px;
+  }
+
+}

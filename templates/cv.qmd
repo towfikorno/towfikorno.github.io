@@ -1,0 +1,88 @@
+---
+pagetitle: "Curriculum Vitae"
+description-meta: @@cv.seo@@
+page-layout: full
+title-block: false
+toc: false
+css: cv.css
+resources:
+  - "@@mediafiles.resume@@"
+# MTI sharing v1
+open-graph:
+  description: @@cv.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+twitter-card:
+  description: @@cv.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+  card-style: summary_large_image
+include-in-header:
+  text: |
+    <meta property="og:url" content="https://towfikulislam.com/cv.html">
+---
+
+```{=html}
+<div id="mti-cv">
+  <h1>@@cv.text1@@</h1>
+  <div class="cv-layout">
+    <div class="cv-profile">
+      <h2>@@identity.name@@</h2>
+      <p class="cv-role">@@identity.role@@</p>
+      <p>@@cv.text2@@</p>
+      <div id="cv-actions" hidden>
+        <a class="cv-button" href="@@mediafiles.resume@@" download><i class="bi bi-download" aria-hidden="true"></i> @@cv.text3@@</a>
+      </div>
+      <nav aria-label="Professional contacts">
+        <a href="@@identity.linkedin@@"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn ↗</a>
+        <a href="@@identity.github@@"><i class="bi bi-github" aria-hidden="true"></i> @@cv.text4@@</a>
+        <a href="mailto:@@identity.email@@"><i class="bi bi-envelope" aria-hidden="true"></i> Email</a>
+      </nav>
+    </div>
+    <div id="cv-fallback">
+      <h2>@@cv.text5@@</h2>
+      <p>@@cv.text6@@</p>
+      <a href="about.html">View my profile →</a>
+    </div>
+    <div id="cv-viewer" hidden>
+      <div class="cv-bar">
+        <span><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> CV.pdf</span>
+        <a target="_blank" rel="noopener" id="cv-open">Open PDF ↗</a>
+        <button type="button" id="cv-expand" hidden>Full screen</button>
+      </div>
+      <iframe title="Curriculum vitae of @@identity.name@@"></iframe>
+    </div>
+  </div>
+</div>
+<script>
+(async () => {
+  const root = document.getElementById('mti-cv');
+  const get = selector => root.querySelector(selector);
+  const url = get('.cv-button').href;
+  try {
+    const response = await fetch(url, {cache:'no-cache'});
+    if (!response.ok) return;
+    const file = await response.blob();
+    if (!(await file.slice(0, 5).text()).startsWith('%PDF-')) return;
+  } catch { return; }
+  const viewer = get('#cv-viewer');
+  get('#cv-open').href = url;
+  get('iframe').src = url + '#view=FitH';
+  get('#cv-fallback').hidden = true;
+  get('#cv-actions').hidden = viewer.hidden = false;
+  const expand = get('#cv-expand');
+  if (document.fullscreenEnabled && viewer.requestFullscreen) {
+    expand.hidden = false;
+    expand.onclick = async () => {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else await viewer.requestFullscreen();
+      } catch { expand.hidden = true; }
+    };
+    document.addEventListener('fullscreenchange', () => {
+      expand.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen';
+    });
+  }
+})();
+</script>
+```

@@ -1,0 +1,77 @@
+---
+pagetitle: "Projects"
+description: @@projects.seo@@
+page-layout: custom
+toc: false
+css: projects.css
+# MTI sharing v1
+open-graph:
+  description: @@projects.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+twitter-card:
+  description: @@projects.seo@@
+  image: @@mediafiles.share@@
+  image-alt: "Md. Towfikul Islam, geographer and development professional"
+  card-style: summary_large_image
+include-in-header:
+  text: |
+    <meta property="og:url" content="https://towfikulislam.com/projects.html">
+---
+
+```{=html}
+<div class="portfolio-p01">
+  <header class="p01-wrap"><h1>@@projects.text1@@</h1></header>
+  <article id="flood-exposure">
+    <div class="p01-wrap p01-intro">
+      <div class="p01-meta">
+        <span>@@projects.text2@@</span>
+        <span>@@projects.text3@@</span>
+      </div>
+      <h2>@@projects.text4@@</h2>
+      <p class="p01-place">@@identity.location@@ · 24 municipalities · QGIS and R</p>
+      <p>@@projects.text5@@</p>
+      <a class="p01-button" href="https://github.com/towfikorno/freising-transport-flood-exposure" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+    </div>
+
+    <section class="p01-results" id="findings">
+      <div class="p01-wrap">
+        <h3>@@projects.text6@@</h3>
+        <table aria-label="District-wide overlap with the modelled 100-year river flood extent">
+          <thead><tr><th scope="col">@@projects.text7@@</th><th scope="col">@@projects.text8@@</th><th scope="col">@@projects.text9@@</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">@@projects.text10@@</th><td>@@projects.text11@@</td><td>14.58%</td></tr>
+            <tr><th scope="row">@@projects.text12@@</th><td>@@projects.text13@@</td><td>27.58%</td></tr>
+          </tbody>
+        </table>
+        <p>@@projects.text14@@</p>
+        <p class="p01-note">@@projects.text15@@</p>
+      </div>
+    </section>
+
+    <section class="p01-wrap p01-details">
+      <h3>@@projects.text16@@</h3>
+      <details open>
+        <summary>@@projects.text17@@</summary>
+        <p>@@projects.text18@@</p>
+      </details>
+      <details>
+        <summary>@@projects.text19@@</summary>
+        <p>@@projects.text20@@</p>
+        <p><a href="https://github.com/towfikorno/freising-transport-flood-exposure/blob/main/DATA_SOURCES.md">Data sources, attribution and licences ↗</a></p>
+      </details>
+      <details>
+        <summary>@@projects.text21@@</summary>
+        <p>@@projects.text22@@</p>
+        <p>@@projects.text23@@</p>
+      </details>
+      <details>
+        <summary>@@projects.text24@@</summary>
+        <p>@@projects.text25@@</p>
+        <p><a href="https://github.com/towfikorno/freising-transport-flood-exposure#reproduce-the-analysis">Reproduce the analysis ↗</a></p>
+      </details>
+      <a class="p01-more" href="research.html#interests">Explore research interests →</a>
+    </section>
+  </article>
+</div>
+```

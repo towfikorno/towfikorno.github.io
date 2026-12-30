@@ -1,0 +1,92 @@
+<footer id="mti-footer" aria-label="Site footer">
+  <svg class="mt-contours" aria-hidden="true" viewBox="0 0 640 240" fill="none" stroke="currentColor">
+    <defs><path id="mt-line" d="M-20 0 C100 -65 124 120 258 62 S384 -10 465 68 S590 169 686 96"/></defs>
+    <use href="#mt-line" y="-90"/>
+    <use href="#mt-line" y="-75"/>
+    <use href="#mt-line" y="-60"/>
+    <use href="#mt-line" y="-45"/>
+    <use href="#mt-line" y="-30"/>
+    <use href="#mt-line" y="-15"/>
+    <use href="#mt-line" y="0"/>
+    <use href="#mt-line" y="15"/>
+    <use href="#mt-line" y="30"/>
+    <use href="#mt-line" y="45"/>
+    <use href="#mt-line" y="60"/>
+    <use href="#mt-line" y="75"/>
+    <use href="#mt-line" y="90"/>
+    <use href="#mt-line" y="105"/>
+    <use href="#mt-line" y="120"/>
+    <use href="#mt-line" y="135"/>
+  </svg>
+  <div class="mt-inner">
+    <div class="mt-intro">
+      <div>
+        <h2>@@footer.text0@@</h2>
+        <p>@@footer.text1@@</p>
+      </div>
+      <a href="#top" class="mt-top" aria-label="Back to top" title="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M4 11l8-8 8 8"/></svg>
+      </a>
+    </div>
+    <div class="mt-columns">
+      <div>
+        <h3>@@identity.name@@</h3>
+        <p>@@identity.role@@</p>
+        <p class="mt-row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>@@identity.location@@</p>
+      </div>
+      <div>
+        <h3>@@footer.text2@@</h3>
+        <a class="mt-row" href="mailto:@@identity.email@@">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+          <span>@@identity.email@@</span>
+        </a>
+        <a class="mt-row" href="@@identity.linkedin@@" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7m0-10v.1M11 10v7m0-4a3 3 0 0 1 6 0v4"/></svg>
+          LinkedIn ↗
+        </a>
+        <a class="mt-row" href="@@identity.github@@" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-3c-3 1-4-1-5-2m5 5v-4l1-2C4 15 3 10 5 7L5 3l4 2a11 11 0 0 1 6 0l4-2v4c2 3 1 8-5 9l1 2v4"/></svg>
+          @@footer.text3@@
+        </a>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>@@footer.text4@@</h3>
+        <div class="mt-links">
+          <a href="about.html">About</a><a href="research.html">Research</a>
+          <a href="projects.html">Projects</a><a href="insights.html">Insights</a>
+          <a href="cv.html">CV</a><a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+    <div class="mt-bottom">
+      <span>© <span id="mt-year">2026</span> @@identity.name@@</span>
+      <span>@@footer.text5@@</span>
+      <details>
+        <summary>@@footer.text6@@</summary>
+        <p>@@footer.text7@@</p>
+      </details>
+    </div>
+  </div>
+</footer>
+<script>
+(() => {
+  const footer = document.getElementById("mti-footer");
+  footer.querySelector("#mt-year").textContent = new Date().getFullYear();
+  footer.querySelector(".mt-top").addEventListener("click", event => {
+    event.preventDefault();
+    window.scrollTo({top: 0, behavior: "instant"});
+    document.querySelector("#quarto-header .navbar-brand")?.focus({preventScroll:true});
+  });
+  // Reuse the navbar destinations, including on nested blog pages.
+  const links = [...document.querySelectorAll('#quarto-header a[href]')];
+  for (const a of footer.querySelectorAll('.mt-links a')) {
+    const file = a.pathname.split('/').pop();
+    const match = links.find(link => link.pathname.endsWith('/' + file));
+    if (match) a.href = match.href;
+    else {
+      const offset = document.querySelector('meta[name="quarto:offset"]')?.content;
+      if (offset) a.href = offset + file;
+    }
+  }
+})();
+</script>
